@@ -1,0 +1,262 @@
+#-----------------------------------------------------------
+# xsim v2025.1 (64-bit)
+# SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Wed Dec  2 03:14:27 2026
+# Process ID         : 24176
+# Current directory  : C:/UVM/GPU_Memory_Vivado/vivado_build/GPU_Memory_Final.sim/sim_1/behav/xsim
+# Command line       : xsim.exe -log C:\UVM\GPU_Memory_Vivado\reports\v6\standard_20261202_031140_741384\logs\axi_random_test_seed202.log -mode tcl -source {xsim.dir/tb_axi_uvm_behav/xsim_script.tcl}
+# Log file           : C:/UVM/GPU_Memory_Vivado/reports/v6/standard_20261202_031140_741384/logs/axi_random_test_seed202.log
+# Journal file       : C:/UVM/GPU_Memory_Vivado/vivado_build/GPU_Memory_Final.sim/sim_1/behav/xsim\xsim.jou
+# Running On         : SNiPY
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : 12th Gen Intel(R) Core(TM) i5-12500H
+# CPU Frequency      : 3110 MHz
+# CPU Physical cores : 12
+# CPU Logical cores  : 16
+# Host memory        : 16849 MB
+# Swap memory        : 10335 MB
+# Total Virtual      : 27184 MB
+# Available Virtual  : 5260 MB
+#-----------------------------------------------------------
+source xsim.dir/tb_axi_uvm_behav/xsim_script.tcl
+# xsim {tb_axi_uvm_behav} -testplusarg UVM_TESTNAME=axi_random_test -autoloadwcfg -runall -sv_seed 202
+Time resolution is 1 ps
+run -all
+UVM_INFO C:/Xilinx/2025.1/Vivado/data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18601) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+====================================
+GPU MEMORY UVM VERIFICATION V5
+TEST=axi_random_test MUTATION=0
+====================================
+UVM_INFO C:/Xilinx/2025.1/Vivado/data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18648) @ 0.00 ns: reporter [NO_DPI_TSTNAME] UVM_NO_DPI defined--getting UVM_TESTNAME directly, without DPI
+UVM_INFO @ 0.00 ns: reporter [RNTST] Running test axi_random_test...
+UVM_INFO C:/Xilinx/2025.1/Vivado/data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18752) @ 0.00 ns: reporter [UVMTOP] UVM testbench topology:
+--------------------------------------------------------------
+Name                       Type                    Size  Value
+--------------------------------------------------------------
+uvm_test_top               axi_random_test         -     @348 
+  env                      axi_env                 -     @379 
+    agent_0                axi_agent               -     @567 
+      ap                   uvm_analysis_port       -     @576 
+      driver               axi_driver              -     @811 
+        rsp_port           uvm_analysis_port       -     @830 
+        seq_item_port      uvm_seq_item_pull_port  -     @820 
+      monitor              axi_monitor             -     @653 
+        ap                 uvm_analysis_port       -     @662 
+      sequencer            axi_sequencer           -     @674 
+        rsp_export         uvm_analysis_export     -     @683 
+        seq_item_export    uvm_seq_item_pull_imp   -     @801 
+        arbitration_queue  array                   0     -    
+        lock_queue         array                   0     -    
+        num_last_reqs      integral                32    'd1  
+        num_last_rsps      integral                32    'd1  
+    agent_1                axi_agent               -     @588 
+      ap                   uvm_analysis_port       -     @597 
+      driver               axi_driver              -     @1010
+        rsp_port           uvm_analysis_port       -     @1029
+        seq_item_port      uvm_seq_item_pull_port  -     @1019
+      monitor              axi_monitor             -     @852 
+        ap                 uvm_analysis_port       -     @861 
+      sequencer            axi_sequencer           -     @873 
+        rsp_export         uvm_analysis_export     -     @882 
+        seq_item_export    uvm_seq_item_pull_imp   -     @1000
+        arbitration_queue  array                   0     -    
+        lock_queue         array                   0     -    
+        num_last_reqs      integral                32    'd1  
+        num_last_rsps      integral                32    'd1  
+    agent_2                axi_agent               -     @609 
+      ap                   uvm_analysis_port       -     @618 
+      driver               axi_driver              -     @1209
+        rsp_port           uvm_analysis_port       -     @1228
+        seq_item_port      uvm_seq_item_pull_port  -     @1218
+      monitor              axi_monitor             -     @1051
+        ap                 uvm_analysis_port       -     @1060
+      sequencer            axi_sequencer           -     @1072
+        rsp_export         uvm_analysis_export     -     @1081
+        seq_item_export    uvm_seq_item_pull_imp   -     @1199
+        arbitration_queue  array                   0     -    
+        lock_queue         array                   0     -    
+        num_last_reqs      integral                32    'd1  
+        num_last_rsps      integral                32    'd1  
+    agent_3                axi_agent               -     @630 
+      ap                   uvm_analysis_port       -     @639 
+      driver               axi_driver              -     @1408
+        rsp_port           uvm_analysis_port       -     @1427
+        seq_item_port      uvm_seq_item_pull_port  -     @1417
+      monitor              axi_monitor             -     @1250
+        ap                 uvm_analysis_port       -     @1259
+      sequencer            axi_sequencer           -     @1271
+        rsp_export         uvm_analysis_export     -     @1280
+        seq_item_export    uvm_seq_item_pull_imp   -     @1398
+        arbitration_queue  array                   0     -    
+        lock_queue         array                   0     -    
+        num_last_reqs      integral                32    'd1  
+        num_last_rsps      integral                32    'd1  
+    coverage_collector     axi_coverage            -     @407 
+      analysis_imp         uvm_analysis_imp        -     @416 
+    scoreboard             axi_scoreboard          -     @388 
+      analysis_export      uvm_analysis_imp        -     @397 
+    virtual_seqr           axi_virtual_sequencer   -     @426 
+      rsp_export           uvm_analysis_export     -     @435 
+      seq_item_export      uvm_seq_item_pull_imp   -     @553 
+      arbitration_queue    array                   0     -    
+      lock_queue           array                   0     -    
+      num_last_reqs        integral                32    'd1  
+      num_last_rsps        integral                32    'd1  
+--------------------------------------------------------------
+
+UVM_INFO C:/Xilinx/2025.1/Vivado/data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(20867) @ 0.00 ns: reporter [UVM/COMP/NAMECHECK] This implementation of the component name checks requires DPI to be enabled
+UVM_INFO ../../../../../verification/axi/uvm/sequences/axi_virtual_seq.svh(110) @ 0.00 ns: uvm_test_top.env.virtual_seqr@@master_virtual_sequence [VSEQ] PHASE 1: MEMORY INITIALIZATION
+RESET_RELEASED TIME=100.00 ns
+UVM_INFO ../../../../../verification/axi/uvm/sequences/axi_init_seq.svh(64) @ 105080.00 ns: uvm_test_top.env.agent_0.sequencer@@init_0 [INIT_PASS] PORT=0 WORDS=2048 BURSTS=128
+UVM_INFO ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(158) @ 105080.00 ns: uvm_test_top.env.agent_0.sequencer@@init_0 [SEQUENCE_REPORT] PORT=0 SENT=128 RECEIVED=128
+UVM_INFO ../../../../../verification/axi/uvm/sequences/axi_init_seq.svh(64) @ 105090.00 ns: uvm_test_top.env.agent_1.sequencer@@init_1 [INIT_PASS] PORT=1 WORDS=2048 BURSTS=128
+UVM_INFO ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(158) @ 105090.00 ns: uvm_test_top.env.agent_1.sequencer@@init_1 [SEQUENCE_REPORT] PORT=1 SENT=128 RECEIVED=128
+UVM_INFO ../../../../../verification/axi/uvm/sequences/axi_init_seq.svh(64) @ 105100.00 ns: uvm_test_top.env.agent_2.sequencer@@init_2 [INIT_PASS] PORT=2 WORDS=2048 BURSTS=128
+UVM_INFO ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(158) @ 105100.00 ns: uvm_test_top.env.agent_2.sequencer@@init_2 [SEQUENCE_REPORT] PORT=2 SENT=128 RECEIVED=128
+UVM_INFO ../../../../../verification/axi/uvm/sequences/axi_init_seq.svh(64) @ 105110.00 ns: uvm_test_top.env.agent_3.sequencer@@init_3 [INIT_PASS] PORT=3 WORDS=2048 BURSTS=128
+UVM_INFO ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(158) @ 105110.00 ns: uvm_test_top.env.agent_3.sequencer@@init_3 [SEQUENCE_REPORT] PORT=3 SENT=128 RECEIVED=128
+UVM_INFO ../../../../../verification/axi/uvm/sequences/axi_virtual_seq.svh(127) @ 105110.00 ns: uvm_test_top.env.virtual_seqr@@master_virtual_sequence [VSEQ] PHASE 2: CONSTRAINED RANDOM
+UVM_INFO ../../../../../verification/axi/uvm/sequences/axi_random_seq.svh(96) @ 3427300.00 ns: uvm_test_top.env.agent_3.sequencer@@random_3 [RANDOM_SEQUENCE_DONE] PORT=3 WRITE_READ_PAIRS=2000
+UVM_INFO ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(158) @ 3427300.00 ns: uvm_test_top.env.agent_3.sequencer@@random_3 [SEQUENCE_REPORT] PORT=3 SENT=4000 RECEIVED=4000
+UVM_INFO ../../../../../verification/axi/uvm/sequences/axi_random_seq.svh(96) @ 3433700.00 ns: uvm_test_top.env.agent_1.sequencer@@random_1 [RANDOM_SEQUENCE_DONE] PORT=1 WRITE_READ_PAIRS=2000
+UVM_INFO ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(158) @ 3433700.00 ns: uvm_test_top.env.agent_1.sequencer@@random_1 [SEQUENCE_REPORT] PORT=1 SENT=4000 RECEIVED=4000
+UVM_INFO ../../../../../verification/axi/uvm/sequences/axi_random_seq.svh(96) @ 3475370.00 ns: uvm_test_top.env.agent_2.sequencer@@random_2 [RANDOM_SEQUENCE_DONE] PORT=2 WRITE_READ_PAIRS=2000
+UVM_INFO ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(158) @ 3475370.00 ns: uvm_test_top.env.agent_2.sequencer@@random_2 [SEQUENCE_REPORT] PORT=2 SENT=4000 RECEIVED=4000
+UVM_INFO ../../../../../verification/axi/uvm/sequences/axi_random_seq.svh(96) @ 3476930.00 ns: uvm_test_top.env.agent_0.sequencer@@random_0 [RANDOM_SEQUENCE_DONE] PORT=0 WRITE_READ_PAIRS=2000
+UVM_INFO ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(158) @ 3476930.00 ns: uvm_test_top.env.agent_0.sequencer@@random_0 [SEQUENCE_REPORT] PORT=0 SENT=4000 RECEIVED=4000
+UVM_INFO ../../../../../verification/axi/uvm/sequences/axi_virtual_seq.svh(182) @ 3476930.00 ns: uvm_test_top.env.virtual_seqr@@master_virtual_sequence [VSEQ] ALL ENABLED PHASES COMPLETED
+UVM_INFO C:/Xilinx/2025.1/Vivado/data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(19968) @ 3477125.00 ns: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_INFO ../../../../../verification/axi/uvm/agents/axi_driver.svh(539) @ 3477125.00 ns: uvm_test_top.env.agent_0.driver [DRIVER_REPORT] PORT=0 ISSUED=4128 COMPLETED=4128 PEAK_OUTSTANDING=9
+UVM_INFO ../../../../../verification/axi/uvm/agents/axi_monitor.svh(475) @ 3477125.00 ns: uvm_test_top.env.agent_0.monitor [MONITOR_REPORT] PORT=0 AW=2128 W=19183 B=2128 AR=2000 R=17135
+UVM_INFO ../../../../../verification/axi/uvm/agents/axi_monitor.svh(488) @ 3477125.00 ns: uvm_test_top.env.agent_0.monitor [MONITOR_COMPLETION] PORT=0 WRITES=2128 READS=2000 PEAK_PENDING=5 SIMULTANEOUS_AW_AR=0
+UVM_INFO ../../../../../verification/axi/uvm/agents/axi_monitor.svh(502) @ 3477125.00 ns: uvm_test_top.env.agent_0.monitor [MONITOR_BACKPRESSURE] PORT=0 AW_STALLS=9834 W_STALLS=16647 B_STALLS=10358 AR_STALLS=0 R_STALLS=91501
+UVM_INFO ../../../../../verification/axi/uvm/agents/axi_monitor.svh(513) @ 3477125.00 ns: uvm_test_top.env.agent_0.monitor [MONITOR_RESET] PORT=0 RESETS=1 FLUSHED=0
+UVM_INFO ../../../../../verification/axi/uvm/agents/axi_agent.svh(112) @ 3477125.00 ns: uvm_test_top.env.agent_0 [AGENT_REPORT] PORT=0 MODE= ACTIVE
+UVM_INFO ../../../../../verification/axi/uvm/agents/axi_driver.svh(539) @ 3477125.00 ns: uvm_test_top.env.agent_1.driver [DRIVER_REPORT] PORT=1 ISSUED=4128 COMPLETED=4128 PEAK_OUTSTANDING=9
+UVM_INFO ../../../../../verification/axi/uvm/agents/axi_monitor.svh(475) @ 3477125.00 ns: uvm_test_top.env.agent_1.monitor [MONITOR_REPORT] PORT=1 AW=2128 W=19182 B=2128 AR=2000 R=17134
+UVM_INFO ../../../../../verification/axi/uvm/agents/axi_monitor.svh(488) @ 3477125.00 ns: uvm_test_top.env.agent_1.monitor [MONITOR_COMPLETION] PORT=1 WRITES=2128 READS=2000 PEAK_PENDING=5 SIMULTANEOUS_AW_AR=0
+UVM_INFO ../../../../../verification/axi/uvm/agents/axi_monitor.svh(502) @ 3477125.00 ns: uvm_test_top.env.agent_1.monitor [MONITOR_BACKPRESSURE] PORT=1 AW_STALLS=9835 W_STALLS=17024 B_STALLS=10561 AR_STALLS=0 R_STALLS=88613
+UVM_INFO ../../../../../verification/axi/uvm/agents/axi_monitor.svh(513) @ 3477125.00 ns: uvm_test_top.env.agent_1.monitor [MONITOR_RESET] PORT=1 RESETS=1 FLUSHED=0
+UVM_INFO ../../../../../verification/axi/uvm/agents/axi_agent.svh(112) @ 3477125.00 ns: uvm_test_top.env.agent_1 [AGENT_REPORT] PORT=1 MODE= ACTIVE
+UVM_INFO ../../../../../verification/axi/uvm/agents/axi_driver.svh(539) @ 3477125.00 ns: uvm_test_top.env.agent_2.driver [DRIVER_REPORT] PORT=2 ISSUED=4128 COMPLETED=4128 PEAK_OUTSTANDING=9
+UVM_INFO ../../../../../verification/axi/uvm/agents/axi_monitor.svh(475) @ 3477125.00 ns: uvm_test_top.env.agent_2.monitor [MONITOR_REPORT] PORT=2 AW=2128 W=19242 B=2128 AR=2000 R=17194
+UVM_INFO ../../../../../verification/axi/uvm/agents/axi_monitor.svh(488) @ 3477125.00 ns: uvm_test_top.env.agent_2.monitor [MONITOR_COMPLETION] PORT=2 WRITES=2128 READS=2000 PEAK_PENDING=5 SIMULTANEOUS_AW_AR=0
+UVM_INFO ../../../../../verification/axi/uvm/agents/axi_monitor.svh(502) @ 3477125.00 ns: uvm_test_top.env.agent_2.monitor [MONITOR_BACKPRESSURE] PORT=2 AW_STALLS=9836 W_STALLS=16345 B_STALLS=10903 AR_STALLS=0 R_STALLS=89779
+UVM_INFO ../../../../../verification/axi/uvm/agents/axi_monitor.svh(513) @ 3477125.00 ns: uvm_test_top.env.agent_2.monitor [MONITOR_RESET] PORT=2 RESETS=1 FLUSHED=0
+UVM_INFO ../../../../../verification/axi/uvm/agents/axi_agent.svh(112) @ 3477125.00 ns: uvm_test_top.env.agent_2 [AGENT_REPORT] PORT=2 MODE= ACTIVE
+UVM_INFO ../../../../../verification/axi/uvm/agents/axi_driver.svh(539) @ 3477125.00 ns: uvm_test_top.env.agent_3.driver [DRIVER_REPORT] PORT=3 ISSUED=4128 COMPLETED=4128 PEAK_OUTSTANDING=9
+UVM_INFO ../../../../../verification/axi/uvm/agents/axi_monitor.svh(475) @ 3477125.00 ns: uvm_test_top.env.agent_3.monitor [MONITOR_REPORT] PORT=3 AW=2128 W=18878 B=2128 AR=2000 R=16830
+UVM_INFO ../../../../../verification/axi/uvm/agents/axi_monitor.svh(488) @ 3477125.00 ns: uvm_test_top.env.agent_3.monitor [MONITOR_COMPLETION] PORT=3 WRITES=2128 READS=2000 PEAK_PENDING=5 SIMULTANEOUS_AW_AR=0
+UVM_INFO ../../../../../verification/axi/uvm/agents/axi_monitor.svh(502) @ 3477125.00 ns: uvm_test_top.env.agent_3.monitor [MONITOR_BACKPRESSURE] PORT=3 AW_STALLS=9837 W_STALLS=16185 B_STALLS=10658 AR_STALLS=0 R_STALLS=90765
+UVM_INFO ../../../../../verification/axi/uvm/agents/axi_monitor.svh(513) @ 3477125.00 ns: uvm_test_top.env.agent_3.monitor [MONITOR_RESET] PORT=3 RESETS=1 FLUSHED=0
+UVM_INFO ../../../../../verification/axi/uvm/agents/axi_agent.svh(112) @ 3477125.00 ns: uvm_test_top.env.agent_3 [AGENT_REPORT] PORT=3 MODE= ACTIVE
+UVM_INFO ../../../../../verification/axi/uvm/env/axi_coverage.svh(429) @ 3477125.00 ns: uvm_test_top.env.coverage_collector [COV_TRANSACTION] TRANSACTION_COVERAGE=85.19%
+UVM_INFO ../../../../../verification/axi/uvm/env/axi_coverage.svh(438) @ 3477125.00 ns: uvm_test_top.env.coverage_collector [COV_MEMORY] MEMORY_COVERAGE=100.00%
+UVM_INFO ../../../../../verification/axi/uvm/env/axi_coverage.svh(447) @ 3477125.00 ns: uvm_test_top.env.coverage_collector [COV_STROBE] STROBE_COVERAGE=100.00%
+UVM_INFO ../../../../../verification/axi/uvm/env/axi_coverage.svh(456) @ 3477125.00 ns: uvm_test_top.env.coverage_collector [COV_LATENCY] LATENCY_COVERAGE=73.33%
+UVM_INFO ../../../../../verification/axi/uvm/env/axi_coverage.svh(465) @ 3477125.00 ns: uvm_test_top.env.coverage_collector [COV_CROSS] PORT_OP_BANK_BINS=64/64
+UVM_INFO ../../../../../verification/axi/uvm/env/axi_coverage.svh(476) @ 3477125.00 ns: uvm_test_top.env.coverage_collector [COV_MASKS] STROBE_BINS=16/16 LENGTH_BINS=16/16 ID_BINS=16/16
+UVM_INFO ../../../../../verification/axi/uvm/env/axi_coverage.svh(486) @ 3477125.00 ns: uvm_test_top.env.coverage_collector [COV_SAMPLES] TRANSACTIONS=16512 MEMORY_BEATS=144778
+UVM_INFO ../../../../../verification/axi/uvm/env/axi_coverage.svh(495) @ 3477125.00 ns: uvm_test_top.env.coverage_collector [COV_FINAL] FUNCTIONAL_COVERAGE=95.06%
+UVM_INFO ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(438) @ 3477125.00 ns: uvm_test_top.env.scoreboard [SCB_TOTAL] TOTAL_TRANSACTIONS=16512
+UVM_INFO ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(449) @ 3477125.00 ns: uvm_test_top.env.scoreboard [SCB_TRAFFIC] LEGAL_WRITES=8512 LEGAL_READS=8000 ERROR_TRANSACTIONS=0
+UVM_INFO ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(461) @ 3477125.00 ns: uvm_test_top.env.scoreboard [SCB_BEATS] WRITE_BEATS=76485 READ_BEATS=68293 CHECKED_BYTES=273172 UPDATED_BYTES=230863
+UVM_INFO ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(472) @ 3477125.00 ns: uvm_test_top.env.scoreboard [SCB_STROBES] ZERO=3418 PARTIAL=30786 FULL=42281
+UVM_INFO ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(484) @ 3477125.00 ns: uvm_test_top.env.scoreboard [SCB_ERRORS] DATA=0 RESPONSE=0 ID=0 UNINITIALIZED=0
+UVM_INFO ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(496) @ 3477125.00 ns: uvm_test_top.env.scoreboard [SCB_PORT] PORT=0 TRANSACTIONS=4128
+UVM_INFO ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(496) @ 3477125.00 ns: uvm_test_top.env.scoreboard [SCB_PORT] PORT=1 TRANSACTIONS=4128
+UVM_INFO ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(496) @ 3477125.00 ns: uvm_test_top.env.scoreboard [SCB_PORT] PORT=2 TRANSACTIONS=4128
+UVM_INFO ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(496) @ 3477125.00 ns: uvm_test_top.env.scoreboard [SCB_PORT] PORT=3 TRANSACTIONS=4128
+UVM_INFO ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(509) @ 3477125.00 ns: uvm_test_top.env.scoreboard [SCB_RESULT] SCOREBOARD_PASS
+UVM_INFO C:/Xilinx/2025.1/Vivado/data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(13673) @ 3477125.00 ns: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :   67
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[AGENT_REPORT]     4
+[COV_CROSS]     1
+[COV_FINAL]     1
+[COV_LATENCY]     1
+[COV_MASKS]     1
+[COV_MEMORY]     1
+[COV_SAMPLES]     1
+[COV_STROBE]     1
+[COV_TRANSACTION]     1
+[DRIVER_REPORT]     4
+[INIT_PASS]     4
+[MONITOR_BACKPRESSURE]     4
+[MONITOR_COMPLETION]     4
+[MONITOR_REPORT]     4
+[MONITOR_RESET]     4
+[NO_DPI_TSTNAME]     1
+[RANDOM_SEQUENCE_DONE]     4
+[RNTST]     1
+[SCB_BEATS]     1
+[SCB_ERRORS]     1
+[SCB_PORT]     4
+[SCB_RESULT]     1
+[SCB_STROBES]     1
+[SCB_TOTAL]     1
+[SCB_TRAFFIC]     1
+[SEQUENCE_REPORT]     8
+[TEST_DONE]     1
+[UVM/COMP/NAMECHECK]     1
+[UVM/RELNOTES]     1
+[UVMTOP]     1
+[VSEQ]     3
+
+----------------------------------------
+SVA_REPORT PORT=0
+SVA_SCENARIOS PORT=0 AW=9834 W=16647 B=10358 AR=0 R=91501 SIMULTANEOUS=0
+SVA_HANDSHAKES PORT=0 AW=2128 W=19183 B=2128 AR=2000 R=17135
+SVA_RESULT PORT=0 ASSERTIONS=10 FAILURES=0
+----------------------------------------
+----------------------------------------
+SVA_REPORT PORT=1
+SVA_SCENARIOS PORT=1 AW=9835 W=17024 B=10561 AR=0 R=88613 SIMULTANEOUS=0
+SVA_HANDSHAKES PORT=1 AW=2128 W=19182 B=2128 AR=2000 R=17134
+SVA_RESULT PORT=1 ASSERTIONS=10 FAILURES=0
+----------------------------------------
+----------------------------------------
+SVA_REPORT PORT=2
+SVA_SCENARIOS PORT=2 AW=9836 W=16345 B=10903 AR=0 R=89779 SIMULTANEOUS=0
+SVA_HANDSHAKES PORT=2 AW=2128 W=19242 B=2128 AR=2000 R=17194
+SVA_RESULT PORT=2 ASSERTIONS=10 FAILURES=0
+----------------------------------------
+----------------------------------------
+SVA_REPORT PORT=3
+SVA_SCENARIOS PORT=3 AW=9837 W=16185 B=10658 AR=0 R=90765 SIMULTANEOUS=0
+SVA_HANDSHAKES PORT=3 AW=2128 W=18878 B=2128 AR=2000 R=16830
+SVA_RESULT PORT=3 ASSERTIONS=10 FAILURES=0
+----------------------------------------
+$finish called at time : 3477125 ns : File "C:/Xilinx/2025.1/Vivado/data/system_verilog/uvm_1.2/xlnx_uvm_package.sv" Line 18699
+run: Time (s): cpu = 00:00:00 ; elapsed = 00:01:23 . Memory (MB): peak = 201.984 ; gain = 0.000
+exit
+INFO: xsimkernel Simulation Memory Usage: 210908 KB (Peak: 210908 KB), Simulation CPU Usage: 80609 ms
+INFO: [Common 17-206] Exiting xsim at Wed Dec  2 03:15:51 2026...

@@ -1,0 +1,112 @@
+Vivado Simulator v2025.1.0
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: C:/Xilinx/2025.1/Vivado/bin/unwrapped/win64.o/xelab.exe --debug typical --relax --mt 2 -L xil_defaultlib -L uvm -L unisims_ver -L unimacro_ver -L secureip --generic_top MUTATION=6 --snapshot tb_axi_uvm_m6_20261202_035707_391502 xil_defaultlib.tb_axi_uvm xil_defaultlib.glbl -log C:\UVM\GPU_Memory_Vivado\reports\v7\quick_20261202_035707_391502\build\mutation_6.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+WARNING: [VRFC 10-3532] module 'glbl' does not have a parameter named 'MUTATION' to override [C:/UVM/GPU_Memory_Vivado/vivado_build/GPU_Memory_Final.sim/sim_1/behav/xsim/glbl.v:6]
+Completed static elaboration
+Starting simulation data flow analysis
+WARNING: [XSIM 43-4468] File : /proj/primebuilds/9999.0_PRIME_0428_0031/installs/data/system_verilog/uvm_1.2/xlnx_uvm_package.sv, Line : 25994, RANDC variable size more than 8 bits. This will be treated as a RAND variable instead.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/verification/axi/uvm/axi_uvm_pkg.sv" Line 4. Module axi_uvm_pkg has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/verification/axi/uvm/axi_uvm_pkg.sv" Line 4. Module axi_uvm_pkg has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/verification/axi/uvm/tb_axi_uvm.sv" Line 4. Module tb_axi_uvm(MUTATION=6) has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/axi/axi_if.sv" Line 4. Module axi_if_default has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/axi/axi_if.sv" Line 4. Module axi_if_default has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/axi/axi_if.sv" Line 4. Module axi_if_default has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/axi/axi_if.sv" Line 4. Module axi_if_default has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/axi/axi_memory_top.sv" Line 3. Module axi_memory_top(MUTATION=6) has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/axi/axi_slave_v4.sv" Line 3. Module axi_slave_v4(MUTATION=6) has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/axi/axi_if.sv" Line 4. Module axi_if_default has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/axi/axi_fifo.sv" Line 3. Module axi_fifo_default has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/axi/axi_fifo.sv" Line 3. Module axi_fifo_default has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/axi/axi_slave.sv" Line 3. Module axi_slave_default has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/axi/axi_slave_v4.sv" Line 3. Module axi_slave_v4(MUTATION=6) has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/axi/axi_if.sv" Line 4. Module axi_if_default has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/axi/axi_fifo.sv" Line 3. Module axi_fifo_default has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/axi/axi_fifo.sv" Line 3. Module axi_fifo_default has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/axi/axi_slave.sv" Line 3. Module axi_slave_default has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/axi/axi_slave_v4.sv" Line 3. Module axi_slave_v4(MUTATION=6) has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/axi/axi_if.sv" Line 4. Module axi_if_default has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/axi/axi_fifo.sv" Line 3. Module axi_fifo_default has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/axi/axi_fifo.sv" Line 3. Module axi_fifo_default has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/axi/axi_slave.sv" Line 3. Module axi_slave_default has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/axi/axi_slave_v4.sv" Line 3. Module axi_slave_v4(MUTATION=6) has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/axi/axi_if.sv" Line 4. Module axi_if_default has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/axi/axi_fifo.sv" Line 3. Module axi_fifo_default has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/axi/axi_fifo.sv" Line 3. Module axi_fifo_default has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/axi/axi_slave.sv" Line 3. Module axi_slave_default has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/banked_memory.sv" Line 3. Module banked_memory(MUTATION=6) has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/memory_bank.sv" Line 2. Module memory_bank has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/memory_bank.sv" Line 2. Module memory_bank has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/memory_bank.sv" Line 2. Module memory_bank has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/memory_bank.sv" Line 2. Module memory_bank has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/memory_bank.sv" Line 2. Module memory_bank has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/memory_bank.sv" Line 2. Module memory_bank has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/memory_bank.sv" Line 2. Module memory_bank has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/memory_bank.sv" Line 2. Module memory_bank has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/verification/axi/uvm/axi_assertions.sv" Line 3. Module axi_assertions_default has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/verification/axi/uvm/axi_assertions.sv" Line 3. Module axi_assertions(PORT_ID=1) has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/verification/axi/uvm/axi_assertions.sv" Line 3. Module axi_assertions(PORT_ID=2) has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/verification/axi/uvm/axi_assertions.sv" Line 3. Module axi_assertions(PORT_ID=3) has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/verification/axi/uvm/tb_axi_uvm.sv" Line 4. Module tb_axi_uvm(MUTATION=6) has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/axi/axi_if.sv" Line 4. Module axi_if_default has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/axi/axi_if.sv" Line 4. Module axi_if_default has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/axi/axi_if.sv" Line 4. Module axi_if_default has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/axi/axi_if.sv" Line 4. Module axi_if_default has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/axi/axi_memory_top.sv" Line 3. Module axi_memory_top(MUTATION=6) has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/axi/axi_slave_v4.sv" Line 3. Module axi_slave_v4(MUTATION=6) has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/axi/axi_if.sv" Line 4. Module axi_if_default has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/axi/axi_fifo.sv" Line 3. Module axi_fifo_default has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/axi/axi_fifo.sv" Line 3. Module axi_fifo_default has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/axi/axi_slave.sv" Line 3. Module axi_slave_default has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/axi/axi_slave_v4.sv" Line 3. Module axi_slave_v4(MUTATION=6) has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/axi/axi_if.sv" Line 4. Module axi_if_default has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/axi/axi_fifo.sv" Line 3. Module axi_fifo_default has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/axi/axi_fifo.sv" Line 3. Module axi_fifo_default has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/axi/axi_slave.sv" Line 3. Module axi_slave_default has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/axi/axi_slave_v4.sv" Line 3. Module axi_slave_v4(MUTATION=6) has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/axi/axi_if.sv" Line 4. Module axi_if_default has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/axi/axi_fifo.sv" Line 3. Module axi_fifo_default has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/axi/axi_fifo.sv" Line 3. Module axi_fifo_default has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/axi/axi_slave.sv" Line 3. Module axi_slave_default has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/axi/axi_slave_v4.sv" Line 3. Module axi_slave_v4(MUTATION=6) has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/axi/axi_if.sv" Line 4. Module axi_if_default has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/axi/axi_fifo.sv" Line 3. Module axi_fifo_default has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/axi/axi_fifo.sv" Line 3. Module axi_fifo_default has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/axi/axi_slave.sv" Line 3. Module axi_slave_default has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/banked_memory.sv" Line 3. Module banked_memory(MUTATION=6) has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/memory_bank.sv" Line 2. Module memory_bank has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/memory_bank.sv" Line 2. Module memory_bank has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/memory_bank.sv" Line 2. Module memory_bank has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/memory_bank.sv" Line 2. Module memory_bank has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/memory_bank.sv" Line 2. Module memory_bank has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/memory_bank.sv" Line 2. Module memory_bank has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/memory_bank.sv" Line 2. Module memory_bank has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/rtl/memory_bank.sv" Line 2. Module memory_bank has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/verification/axi/uvm/axi_assertions.sv" Line 3. Module axi_assertions_default has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/verification/axi/uvm/axi_assertions.sv" Line 3. Module axi_assertions(PORT_ID=1) has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/verification/axi/uvm/axi_assertions.sv" Line 3. Module axi_assertions(PORT_ID=2) has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/verification/axi/uvm/axi_assertions.sv" Line 3. Module axi_assertions(PORT_ID=3) has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/vivado_build/GPU_Memory_Final.sim/sim_1/behav/xsim/glbl.v" Line 6. Module glbl has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/UVM/GPU_Memory_Vivado/vivado_build/GPU_Memory_Final.sim/sim_1/behav/xsim/glbl.v" Line 6. Module glbl has a timescale but at least one module in design doesn't have timescale.
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package uvm.uvm_pkg
+Compiling package std.std
+Compiling package xil_defaultlib.axi_uvm_pkg
+Compiling module xil_defaultlib.axi_if_default
+Compiling module xil_defaultlib.axi_fifo_default
+Compiling module xil_defaultlib.axi_slave_default
+Compiling module xil_defaultlib.axi_slave_v4(MUTATION=6)
+Compiling module xil_defaultlib.memory_bank
+Compiling module xil_defaultlib.banked_memory(MUTATION=6)
+Compiling module xil_defaultlib.axi_memory_top(MUTATION=6)
+Compiling module xil_defaultlib.axi_assertions_default
+Compiling module xil_defaultlib.axi_assertions(PORT_ID=1)
+Compiling module xil_defaultlib.axi_assertions(PORT_ID=2)
+Compiling module xil_defaultlib.axi_assertions(PORT_ID=3)
+Compiling module xil_defaultlib.tb_axi_uvm(MUTATION=6)
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_axi_uvm_m6_20261202_035707_391502

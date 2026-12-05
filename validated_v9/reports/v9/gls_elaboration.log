@@ -1,0 +1,36 @@
+Vivado Simulator v2025.1.0
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: C:/Xilinx/2025.1/Vivado/bin/unwrapped/win64.o/xelab.exe --debug typical --relax --mt 2 -L gls_lib -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_gls_behav gls_lib.tb_gls gls_lib.glbl -log C:\UVM\GPU_Memory_Vivado\reports\v9\gls_elaboration.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module unisims_ver.LUT6
+Compiling module unisims_ver.RB36_INTERNAL_VLOG(READ_WIDTH_A=...
+Compiling module unisims_ver.RAMB36E1(READ_WIDTH_A=36,READ_WI...
+Compiling module unisims_ver.LUT5
+Compiling module unisims_ver.x_lut3_mux8
+Compiling module unisims_ver.LUT3
+Compiling module unisims_ver.LUT4
+Compiling module gls_lib.memory_bank
+Compiling module unisims_ver.FDRE_default
+Compiling module gls_lib.memory_bank_0
+Compiling module gls_lib.memory_bank_1
+Compiling module unisims_ver.MUXF7
+Compiling module gls_lib.memory_bank_2
+Compiling module gls_lib.memory_bank_3
+Compiling module gls_lib.memory_bank_4
+Compiling module gls_lib.memory_bank_5
+Compiling module gls_lib.memory_bank_6
+Compiling module unisims_ver.x_lut2_mux4
+Compiling module unisims_ver.LUT2
+Compiling module unisims_ver.x_lut1_mux2
+Compiling module unisims_ver.LUT1(INIT=2'b01)
+Compiling module gls_lib.banked_memory
+Compiling module gls_lib.tb_gls
+Compiling module gls_lib.glbl
+Built simulation snapshot tb_gls_behav

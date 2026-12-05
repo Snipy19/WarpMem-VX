@@ -1,0 +1,61 @@
+{
+    "summary": {
+        "total_runs": 1,
+        "golden_runs": 1,
+        "golden_passed": 1,
+        "golden_failed": 0,
+        "golden_pass_rate": 100.0,
+        "mutants_planned": 9,
+        "mutants_tested": 0,
+        "mutants_detected": 0,
+        "detected_mutation_ids": [],
+        "mutation_score": null,
+        "mutant_runs": 0,
+        "detected_runs": 0,
+        "survived_runs": 0,
+        "infrastructure_errors": 0,
+        "inconclusive_runs": 0,
+        "detection_rate": null,
+        "build_failures": 0,
+        "runtime_seconds": 54.42
+    },
+    "builds": [
+        {
+            "mutation": 0,
+            "snapshot": "tb_axi_uvm_m0_20261202_035435_543763",
+            "success": true,
+            "return_code": 0,
+            "execution_error": "",
+            "runtime_seconds": 49.04,
+            "log": "C:\\UVM\\GPU_Memory_Vivado\\reports\\v7\\quick_20261202_035435_543763\\build\\mutation_0.log"
+        }
+    ],
+    "runs": [
+        {
+            "mutation": 0,
+            "fault": "Golden RTL",
+            "seed": 42,
+            "test": "axi_smoke_test",
+            "status": "GOLDEN_PASS",
+            "transactions": 2352,
+            "checked_bytes": 52468,
+            "uvm_errors": 0,
+            "uvm_fatals": 0,
+            "assertions": 40,
+            "assertion_failures": 0,
+            "data_mismatches": null,
+            "response_mismatches": null,
+            "id_mismatches": null,
+            "scoreboard_pass": true,
+            "correct_configuration": true,
+            "completed": true,
+            "simulator_crash": false,
+            "return_code": 0,
+            "execution_error": "",
+            "runtime_seconds": 5.38,
+            "evidence_count": 0,
+            "first_evidence": "",
+            "log": "C:\\UVM\\GPU_Memory_Vivado\\reports\\v7\\quick_20261202_035435_543763\\logs\\m0_seed42.log"
+        }
+    ]
+}

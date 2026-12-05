@@ -1,0 +1,102 @@
+# ============================================
+# WarpMem-VX
+# Git repository exclusion rules
+# ============================================
+
+# Vivado generated directories
+.Xil/
+vivado_build/
+gls_build/
+xsim.dir/
+*.cache/
+*.runs/
+*.sim/
+*.gen/
+*.hw/
+*.ip_user_files/
+
+# Duplicate project directories
+/GPU_Memory_Vivado/
+/backup_v5_pre_debug/
+/rtl_backup_v7/
+/V7_3_RTL/
+
+# Duplicate historical reports
+/validated_v6/reports/
+/validated_v7/reports/
+/validated_v7_final/reports/
+
+# Duplicate regression console output
+*.console.txt
+
+# Generated hardware and simulation artifacts
+*.dcp
+*.bit
+*.bin
+*.wdb
+*.wcfg
+*.sdb
+*.rlx
+*.pb
+*.jou
+*.exe
+*.dll
+*.obj
+*.o
+*.str
+*.xdbg
+*.dbg
+
+# Root-level temporary files
+/vivado.log
+/vivado_*.log
+/dfx_runtime.txt
+/xelab.pb
+
+# Simulator temporary files
+xsimkernel.log
+xsimcrash.log
+
+# Backup scripts and archives
+*_backup.py
+*.bak
+*.zip
+*.7z
+*.rar
+*.tmp
+
+# Python generated files
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+
+# IDE and operating system
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Credentials and licenses
+.env
+.env.*
+*.key
+*.pem
+*.lic
+credentials.json
+secrets.json
+
+# Preserve project source and verification reports
+!reports/**/*.log
+!reports/**/*.rpt
+!reports/**/*.csv
+!reports/**/*.json
+!reports/**/*.html
+
+# Preserve documentation
+!docs/**/*.png
+!docs/**/*.svg
+!docs/**/*.dot
+!docs/**/*.md

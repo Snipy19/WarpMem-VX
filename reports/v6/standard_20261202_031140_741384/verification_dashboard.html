@@ -1,0 +1,680 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport"
+      content="width=device-width, initial-scale=1">
+
+<title>GPU Memory Verification Dashboard</title>
+
+<style>
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #090d14;
+    color: #e5e7eb;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    max-width: 1500px;
+    margin: auto;
+    padding: 32px;
+}
+
+header {
+    border-bottom: 2px solid #76b900;
+    padding-bottom: 24px;
+    margin-bottom: 30px;
+}
+
+h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #94a3b8;
+}
+
+.status {
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+}
+
+.card, .panel {
+    background: #111827;
+    border: 1px solid #263244;
+    border-radius: 10px;
+    padding: 22px;
+}
+
+.label {
+    font-size: 12px;
+    color: #94a3b8;
+    letter-spacing: 1px;
+}
+
+.value {
+    font-size: 32px;
+    color: #76b900;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+.panel {
+    margin-top: 28px;
+}
+
+.coverage-item {
+    margin: 24px 0;
+}
+
+.coverage-label {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.track {
+    height: 12px;
+    background: #263244;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.fill {
+    height: 100%;
+    background: #76b900;
+}
+
+p {
+    color: #94a3b8;
+    font-size: 14px;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+th, td {
+    text-align: left;
+    padding: 13px;
+    border-bottom: 1px solid #263244;
+    white-space: nowrap;
+}
+
+th {
+    background: #182233;
+    color: #94a3b8;
+}
+
+tr:hover {
+    background: #182233;
+}
+
+.pass {
+    color: #76b900;
+    font-weight: bold;
+}
+
+.fail {
+    color: #ef4444;
+    font-weight: bold;
+}
+
+footer {
+    margin-top: 30px;
+    text-align: center;
+    color: #64748b;
+    font-size: 13px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+
+    <h1>GPU Memory Subsystem Verification</h1>
+
+    <div class="subtitle">
+        SystemVerilog | UVM 1.2 |
+        AXI Burst Subsystem | Multi-Agent Verification
+    </div>
+
+    <div class="status pass">
+        REGRESSION PASSED
+    </div>
+
+</header>
+
+<div class="grid">
+    
+    <div class="card">
+        <div class="label">PASS RATE</div>
+        <div class="value">100.00%</div>
+    </div>
+    
+    <div class="card">
+        <div class="label">SIMULATION RUNS</div>
+        <div class="value">25</div>
+    </div>
+    
+    <div class="card">
+        <div class="label">VERIFIED TRANSACTIONS</div>
+        <div class="value">278,960</div>
+    </div>
+    
+    <div class="card">
+        <div class="label">CHECKED BYTES</div>
+        <div class="value">3,607,812</div>
+    </div>
+    
+    <div class="card">
+        <div class="label">ASSERTION INSTANCE-RUNS</div>
+        <div class="value">1,000</div>
+    </div>
+    
+    <div class="card">
+        <div class="label">ASSERTION FAILURES</div>
+        <div class="value">0</div>
+    </div>
+    
+    <div class="card">
+        <div class="label">MEAN RUN COVERAGE</div>
+        <div class="value">87.68%</div>
+    </div>
+    
+    <div class="card">
+        <div class="label">MAX RUN COVERAGE</div>
+        <div class="value">100.00%</div>
+    </div>
+    
+    <div class="card">
+        <div class="label">RUNTIME</div>
+        <div class="value">11.75 min</div>
+    </div>
+    
+</div>
+
+<div class="panel">
+    <h2>Functional Coverage by Test</h2>
+    
+    <div class="coverage-item">
+        <div class="coverage-label">
+            <span>axi_smoke_test</span>
+            <span>98.87%</span>
+        </div>
+
+        <div class="track">
+            <div class="fill"
+                 style="width:98.868%">
+            </div>
+        </div>
+
+        <p>
+            5/5 passed |
+            11,760 transactions
+        </p>
+    </div>
+    
+    <div class="coverage-item">
+        <div class="coverage-label">
+            <span>axi_random_test</span>
+            <span>95.06%</span>
+        </div>
+
+        <div class="track">
+            <div class="fill"
+                 style="width:95.06%">
+            </div>
+        </div>
+
+        <p>
+            5/5 passed |
+            82,560 transactions
+        </p>
+    </div>
+    
+    <div class="coverage-item">
+        <div class="coverage-label">
+            <span>axi_stress_test</span>
+            <span>69.71%</span>
+        </div>
+
+        <div class="track">
+            <div class="fill"
+                 style="width:69.71%">
+            </div>
+        </div>
+
+        <p>
+            5/5 passed |
+            89,600 transactions
+        </p>
+    </div>
+    
+    <div class="coverage-item">
+        <div class="coverage-label">
+            <span>axi_error_test</span>
+            <span>74.77%</span>
+        </div>
+
+        <div class="track">
+            <div class="fill"
+                 style="width:74.77%">
+            </div>
+        </div>
+
+        <p>
+            5/5 passed |
+            20,480 transactions
+        </p>
+    </div>
+    
+    <div class="coverage-item">
+        <div class="coverage-label">
+            <span>axi_full_test</span>
+            <span>100.00%</span>
+        </div>
+
+        <div class="track">
+            <div class="fill"
+                 style="width:100.0%">
+            </div>
+        </div>
+
+        <p>
+            5/5 passed |
+            74,560 transactions
+        </p>
+    </div>
+    
+</div>
+
+<div class="panel">
+
+    <h2>Detailed Regression Results</h2>
+
+    <div class="table-wrapper">
+
+    <table>
+
+        <thead>
+            <tr>
+                <th>Test</th>
+                <th>Seed</th>
+                <th>Status</th>
+                <th>Transactions</th>
+                <th>Coverage</th>
+                <th>Checked Bytes</th>
+                <th>Assertion Failures</th>
+                <th>Peak Outstanding</th>
+                <th>Runtime</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            
+    <tr>
+        <td>axi_smoke_test</td>
+        <td>42</td>
+        <td class="pass">PASS</td>
+        <td>2,352</td>
+        <td>98.39%</td>
+        <td>52,048</td>
+        <td>0</td>
+        <td>9</td>
+        <td>4.71s</td>
+    </tr>
+    
+    <tr>
+        <td>axi_smoke_test</td>
+        <td>101</td>
+        <td class="pass">PASS</td>
+        <td>2,352</td>
+        <td>99.06%</td>
+        <td>52,480</td>
+        <td>0</td>
+        <td>9</td>
+        <td>5.21s</td>
+    </tr>
+    
+    <tr>
+        <td>axi_smoke_test</td>
+        <td>202</td>
+        <td class="pass">PASS</td>
+        <td>2,352</td>
+        <td>99.64%</td>
+        <td>52,412</td>
+        <td>0</td>
+        <td>9</td>
+        <td>4.69s</td>
+    </tr>
+    
+    <tr>
+        <td>axi_smoke_test</td>
+        <td>303</td>
+        <td class="pass">PASS</td>
+        <td>2,352</td>
+        <td>98.91%</td>
+        <td>52,160</td>
+        <td>0</td>
+        <td>9</td>
+        <td>4.61s</td>
+    </tr>
+    
+    <tr>
+        <td>axi_smoke_test</td>
+        <td>404</td>
+        <td class="pass">PASS</td>
+        <td>2,352</td>
+        <td>98.34%</td>
+        <td>51,944</td>
+        <td>0</td>
+        <td>9</td>
+        <td>4.57s</td>
+    </tr>
+    
+    <tr>
+        <td>axi_random_test</td>
+        <td>42</td>
+        <td class="pass">PASS</td>
+        <td>16,512</td>
+        <td>95.06%</td>
+        <td>270,060</td>
+        <td>0</td>
+        <td>9</td>
+        <td>72.24s</td>
+    </tr>
+    
+    <tr>
+        <td>axi_random_test</td>
+        <td>101</td>
+        <td class="pass">PASS</td>
+        <td>16,512</td>
+        <td>95.06%</td>
+        <td>274,096</td>
+        <td>0</td>
+        <td>9</td>
+        <td>69.76s</td>
+    </tr>
+    
+    <tr>
+        <td>axi_random_test</td>
+        <td>202</td>
+        <td class="pass">PASS</td>
+        <td>16,512</td>
+        <td>95.06%</td>
+        <td>273,172</td>
+        <td>0</td>
+        <td>9</td>
+        <td>85.25s</td>
+    </tr>
+    
+    <tr>
+        <td>axi_random_test</td>
+        <td>303</td>
+        <td class="pass">PASS</td>
+        <td>16,512</td>
+        <td>95.06%</td>
+        <td>270,368</td>
+        <td>0</td>
+        <td>9</td>
+        <td>102.14s</td>
+    </tr>
+    
+    <tr>
+        <td>axi_random_test</td>
+        <td>404</td>
+        <td class="pass">PASS</td>
+        <td>16,512</td>
+        <td>95.06%</td>
+        <td>269,692</td>
+        <td>0</td>
+        <td>9</td>
+        <td>82.15s</td>
+    </tr>
+    
+    <tr>
+        <td>axi_stress_test</td>
+        <td>42</td>
+        <td class="pass">PASS</td>
+        <td>17,920</td>
+        <td>69.71%</td>
+        <td>147,456</td>
+        <td>0</td>
+        <td>9</td>
+        <td>10.42s</td>
+    </tr>
+    
+    <tr>
+        <td>axi_stress_test</td>
+        <td>101</td>
+        <td class="pass">PASS</td>
+        <td>17,920</td>
+        <td>69.71%</td>
+        <td>147,456</td>
+        <td>0</td>
+        <td>9</td>
+        <td>10.39s</td>
+    </tr>
+    
+    <tr>
+        <td>axi_stress_test</td>
+        <td>202</td>
+        <td class="pass">PASS</td>
+        <td>17,920</td>
+        <td>69.71%</td>
+        <td>147,456</td>
+        <td>0</td>
+        <td>9</td>
+        <td>10.49s</td>
+    </tr>
+    
+    <tr>
+        <td>axi_stress_test</td>
+        <td>303</td>
+        <td class="pass">PASS</td>
+        <td>17,920</td>
+        <td>69.71%</td>
+        <td>147,456</td>
+        <td>0</td>
+        <td>9</td>
+        <td>10.52s</td>
+    </tr>
+    
+    <tr>
+        <td>axi_stress_test</td>
+        <td>404</td>
+        <td class="pass">PASS</td>
+        <td>17,920</td>
+        <td>69.71%</td>
+        <td>147,456</td>
+        <td>0</td>
+        <td>9</td>
+        <td>10.47s</td>
+    </tr>
+    
+    <tr>
+        <td>axi_error_test</td>
+        <td>42</td>
+        <td class="pass">PASS</td>
+        <td>4,096</td>
+        <td>74.77%</td>
+        <td>32,768</td>
+        <td>0</td>
+        <td>9</td>
+        <td>4.45s</td>
+    </tr>
+    
+    <tr>
+        <td>axi_error_test</td>
+        <td>101</td>
+        <td class="pass">PASS</td>
+        <td>4,096</td>
+        <td>74.77%</td>
+        <td>32,768</td>
+        <td>0</td>
+        <td>9</td>
+        <td>4.40s</td>
+    </tr>
+    
+    <tr>
+        <td>axi_error_test</td>
+        <td>202</td>
+        <td class="pass">PASS</td>
+        <td>4,096</td>
+        <td>74.77%</td>
+        <td>32,768</td>
+        <td>0</td>
+        <td>9</td>
+        <td>4.41s</td>
+    </tr>
+    
+    <tr>
+        <td>axi_error_test</td>
+        <td>303</td>
+        <td class="pass">PASS</td>
+        <td>4,096</td>
+        <td>74.77%</td>
+        <td>32,768</td>
+        <td>0</td>
+        <td>9</td>
+        <td>4.45s</td>
+    </tr>
+    
+    <tr>
+        <td>axi_error_test</td>
+        <td>404</td>
+        <td class="pass">PASS</td>
+        <td>4,096</td>
+        <td>74.77%</td>
+        <td>32,768</td>
+        <td>0</td>
+        <td>9</td>
+        <td>4.46s</td>
+    </tr>
+    
+    <tr>
+        <td>axi_full_test</td>
+        <td>42</td>
+        <td class="pass">PASS</td>
+        <td>14,912</td>
+        <td>100.00%</td>
+        <td>218,576</td>
+        <td>0</td>
+        <td>9</td>
+        <td>43.12s</td>
+    </tr>
+    
+    <tr>
+        <td>axi_full_test</td>
+        <td>101</td>
+        <td class="pass">PASS</td>
+        <td>14,912</td>
+        <td>100.00%</td>
+        <td>219,800</td>
+        <td>0</td>
+        <td>9</td>
+        <td>44.27s</td>
+    </tr>
+    
+    <tr>
+        <td>axi_full_test</td>
+        <td>202</td>
+        <td class="pass">PASS</td>
+        <td>14,912</td>
+        <td>100.00%</td>
+        <td>217,868</td>
+        <td>0</td>
+        <td>9</td>
+        <td>36.39s</td>
+    </tr>
+    
+    <tr>
+        <td>axi_full_test</td>
+        <td>303</td>
+        <td class="pass">PASS</td>
+        <td>14,912</td>
+        <td>100.00%</td>
+        <td>216,980</td>
+        <td>0</td>
+        <td>9</td>
+        <td>36.01s</td>
+    </tr>
+    
+    <tr>
+        <td>axi_full_test</td>
+        <td>404</td>
+        <td class="pass">PASS</td>
+        <td>14,912</td>
+        <td>100.00%</td>
+        <td>215,036</td>
+        <td>0</td>
+        <td>9</td>
+        <td>35.42s</td>
+    </tr>
+    
+        </tbody>
+
+    </table>
+
+    </div>
+
+</div>
+
+<div class="panel">
+
+    <h2>Verification Scope</h2>
+
+    <p>
+        Functional coverage refers to implemented
+        verification coverage bins, not RTL code coverage.
+    </p>
+
+    <p>
+        Assertion instance-runs represent assertion
+        instances across simulations, not the total
+        number of assertion evaluations.
+    </p>
+
+    <p>
+        Transaction totals are cumulative across runs.
+    </p>
+
+</div>
+
+<footer>
+    Automated Verification Infrastructure |
+    GPU Memory Subsystem | V6.3
+</footer>
+
+</div>
+
+</body>
+</html>

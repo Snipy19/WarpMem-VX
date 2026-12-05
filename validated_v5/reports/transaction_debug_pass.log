@@ -1,0 +1,36 @@
+Time resolution is 1 ps
+UVM_INFO C:/Xilinx/2025.1/Vivado/data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18601) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+-----------------------------------
+AXI_TRANSACTION_DEBUG_PASS
+TRANSACTIONS_CHECKED=1000
+READ_COUNT=505
+WRITE_COUNT=495
+LENGTH_BINS=16/16
+ID_BINS=16/16
+STROBE_BINS=16/16
+BANK_BINS=8/8
+CONSTRAINT_VALIDATION=PASS
+RESPONSE_PREDICTION=PASS
+DYNAMIC_ARRAY_VALIDATION=PASS
+ACTUAL_UVM_CLONE=PASS
+-----------------------------------
+$finish called at time : 0 fs : File "C:/UVM/GPU_Memory_Vivado/verification/axi/uvm/tb_transaction_debug.sv" Line 181

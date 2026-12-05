@@ -1,0 +1,33 @@
+{
+    "source": "C:\\UVM\\GPU_Memory_Vivado\\reports\\v7\\quick_20261202_035707_391502",
+    "method": "offline log reclassification",
+    "new_simulations": 0,
+    "original_summary": {
+        "total_runs": 10,
+        "golden_runs": 1,
+        "golden_passed": 1,
+        "golden_failed": 0,
+        "golden_pass_rate": 100.0,
+        "mutants_planned": 9,
+        "mutants_tested": 9,
+        "mutants_detected": 7,
+        "detected_mutation_ids": [
+            1,
+            2,
+            3,
+            5,
+            7,
+            8,
+            9
+        ],
+        "mutation_score": 77.78,
+        "mutant_runs": 9,
+        "detected_runs": 7,
+        "survived_runs": 0,
+        "infrastructure_errors": 0,
+        "inconclusive_runs": 2,
+        "detection_rate": 77.78,
+        "build_failures": 0,
+        "runtime_seconds": 434.54
+    }
+}

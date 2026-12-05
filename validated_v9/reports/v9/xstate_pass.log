@@ -1,0 +1,96 @@
+#-----------------------------------------------------------
+# xsim v2025.1 (64-bit)
+# SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Wed Dec  2 04:23:05 2026
+# Process ID         : 36556
+# Current directory  : C:/UVM/GPU_Memory_Vivado/vivado_build/GPU_Memory_Final.sim/sim_1/behav/xsim
+# Command line       : xsim.exe -log C:\UVM\GPU_Memory_Vivado\reports\v9\xstate_pass.log -mode tcl -source {xsim.dir/tb_xstate_behav/xsim_script.tcl}
+# Log file           : C:/UVM/GPU_Memory_Vivado/reports/v9/xstate_pass.log
+# Journal file       : C:/UVM/GPU_Memory_Vivado/vivado_build/GPU_Memory_Final.sim/sim_1/behav/xsim\xsim.jou
+# Running On         : SNiPY
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : 12th Gen Intel(R) Core(TM) i5-12500H
+# CPU Frequency      : 3110 MHz
+# CPU Physical cores : 12
+# CPU Logical cores  : 16
+# Host memory        : 16849 MB
+# Swap memory        : 10335 MB
+# Total Virtual      : 27184 MB
+# Available Virtual  : 6908 MB
+#-----------------------------------------------------------
+source xsim.dir/tb_xstate_behav/xsim_script.tcl
+# xsim {tb_xstate_behav} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+XSTATE_CHECK_PASS reset outputs known
+XSTATE_CHECK_PASS reset release ready
+XSTATE_CHECK_PASS P0 unwritten word unknown
+XSTATE_CHECK_PASS P0 write response
+XSTATE_CHECK_PASS P0 initialized word
+XSTATE_CHECK_PASS P0 partial write response
+XSTATE_CHECK_PASS P0 partial unknown bytes
+XSTATE_CHECK_PASS P0 remaining write response
+XSTATE_CHECK_PASS P0 all bytes known
+XSTATE_CHECK_PASS P0 out of range
+XSTATE_CHECK_PASS P0 unaligned
+XSTATE_CHECK_PASS P1 unwritten word unknown
+XSTATE_CHECK_PASS P1 write response
+XSTATE_CHECK_PASS P1 initialized word
+XSTATE_CHECK_PASS P1 partial write response
+XSTATE_CHECK_PASS P1 partial unknown bytes
+XSTATE_CHECK_PASS P1 remaining write response
+XSTATE_CHECK_PASS P1 all bytes known
+XSTATE_CHECK_PASS P1 out of range
+XSTATE_CHECK_PASS P1 unaligned
+XSTATE_CHECK_PASS P2 unwritten word unknown
+XSTATE_CHECK_PASS P2 write response
+XSTATE_CHECK_PASS P2 initialized word
+XSTATE_CHECK_PASS P2 partial write response
+XSTATE_CHECK_PASS P2 partial unknown bytes
+XSTATE_CHECK_PASS P2 remaining write response
+XSTATE_CHECK_PASS P2 all bytes known
+XSTATE_CHECK_PASS P2 out of range
+XSTATE_CHECK_PASS P2 unaligned
+XSTATE_CHECK_PASS P3 unwritten word unknown
+XSTATE_CHECK_PASS P3 write response
+XSTATE_CHECK_PASS P3 initialized word
+XSTATE_CHECK_PASS P3 partial write response
+XSTATE_CHECK_PASS P3 partial unknown bytes
+XSTATE_CHECK_PASS P3 remaining write response
+XSTATE_CHECK_PASS P3 all bytes known
+XSTATE_CHECK_PASS P3 out of range
+XSTATE_CHECK_PASS P3 unaligned
+XSTATE_CHECK_PASS stalled response stable
+XSTATE_CHECK_PASS stalled response stable
+XSTATE_CHECK_PASS stalled response stable
+XSTATE_CHECK_PASS reset outputs known
+XSTATE_CHECK_PASS reset release ready
+XSTATE_CHECK_PASS no stale response
+XSTATE_CHECK_PASS no stale response
+XSTATE_CHECK_PASS no stale response
+XSTATE_CHECK_PASS no stale response
+XSTATE_CHECK_PASS no stale response
+XSTATE_CHECK_PASS no stale response
+XSTATE_CHECK_PASS no stale response
+XSTATE_CHECK_PASS no stale response
+XSTATE_CHECK_PASS no stale response
+XSTATE_CHECK_PASS no stale response
+XSTATE_CHECK_PASS P0 reset retention
+XSTATE_CHECK_PASS P0 recovery write
+XSTATE_CHECK_PASS P0 recovery read
+XSTATE_CHECK_PASS P1 reset retention
+XSTATE_CHECK_PASS P1 recovery write
+XSTATE_CHECK_PASS P1 recovery read
+XSTATE_CHECK_PASS P2 reset retention
+XSTATE_CHECK_PASS P2 recovery write
+XSTATE_CHECK_PASS P2 recovery read
+XSTATE_CHECK_PASS P3 reset retention
+XSTATE_CHECK_PASS P3 recovery write
+XSTATE_CHECK_PASS P3 recovery read
+XSTATE_PASS CHECKS=65
+$finish called at time : 2690 ns : File "C:/UVM/GPU_Memory_Vivado/tb/v9/tb_xstate.sv" Line 75
+exit
+INFO: [Common 17-206] Exiting xsim at Wed Dec  2 04:23:07 2026...

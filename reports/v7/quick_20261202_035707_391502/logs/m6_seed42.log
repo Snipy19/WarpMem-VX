@@ -1,0 +1,721 @@
+#-----------------------------------------------------------
+# xsim v2025.1 (64-bit)
+# SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Wed Dec  2 04:02:08 2026
+# Process ID         : 32632
+# Current directory  : C:/UVM/GPU_Memory_Vivado/vivado_build/GPU_Memory_Final.sim/sim_1/behav/xsim
+# Command line       : xsim.exe -log C:\UVM\GPU_Memory_Vivado\reports\v7\quick_20261202_035707_391502\logs\m6_seed42.log -mode tcl -source {xsim.dir/tb_axi_uvm_m6_20261202_035707_391502/xsim_script.tcl}
+# Log file           : C:/UVM/GPU_Memory_Vivado/reports/v7/quick_20261202_035707_391502/logs/m6_seed42.log
+# Journal file       : C:/UVM/GPU_Memory_Vivado/vivado_build/GPU_Memory_Final.sim/sim_1/behav/xsim\xsim.jou
+# Running On         : SNiPY
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : 12th Gen Intel(R) Core(TM) i5-12500H
+# CPU Frequency      : 3110 MHz
+# CPU Physical cores : 12
+# CPU Logical cores  : 16
+# Host memory        : 16849 MB
+# Swap memory        : 10335 MB
+# Total Virtual      : 27184 MB
+# Available Virtual  : 6820 MB
+#-----------------------------------------------------------
+source xsim.dir/tb_axi_uvm_m6_20261202_035707_391502/xsim_script.tcl
+# xsim {tb_axi_uvm_m6_20261202_035707_391502} -testplusarg UVM_TESTNAME=axi_smoke_test -autoloadwcfg -runall -sv_seed 42
+Time resolution is 1 ps
+run -all
+UVM_INFO C:Xilÿÿÿ‚5.1Vivadodata/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18601) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+====================================
+GPU MEMORY UVM VERIFICATION V5
+TEST=axi_smoke_test MUTATION=6
+====================================
+UVM_INFO C:Xilÿÿÿ‚5.1Vivadodata/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18648) @ 0.00 ns: reporter [NO_DPI_TSTNAME] UVM_NO_DPI defined--getting UVM_TESTNAME directly, without DPI
+UVM_INFO @ 0.00 ns: reporter [RNTST] Running test axi_smoke_test...
+UVM_INFO C:Xilÿÿÿ‚5.1Vivadodata/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18752) @ 0.00 ns: reporter [UVMTOP] UVM testbench topology:
+--------------------------------------------------------------
+Name                       Type                    Size  Value
+--------------------------------------------------------------
+uvm_test_top               axi_smoke_test          -     @348 
+  env                      axi_env                 -     @379 
+    agent_0                axi_agent               -     @567 
+      ap                   uvm_analysis_port       -     @576 
+      driver               axi_driver              -     @811 
+        rsp_port           uvm_analysis_port       -     @830 
+        seq_item_port      uvm_seq_item_pull_port  -     @820 
+      monitor              axi_monitor             -     @653 
+        ap                 uvm_analysis_port       -     @662 
+      sequencer            axi_sequencer           -     @674 
+        rsp_export         uvm_analysis_export     -     @683 
+        seq_item_export    uvm_seq_item_pull_imp   -     @801 
+        arbitration_queue  array                   0     -    
+        lock_queue         array                   0     -    
+        num_last_reqs      integral                32    'd1  
+        num_last_rsps      integral                32    'd1  
+    agent_1                axi_agent               -     @588 
+      ap                   uvm_analysis_port       -     @597 
+      driver               axi_driver              -     @1010
+        rsp_port           uvm_analysis_port       -     @1029
+        seq_item_port      uvm_seq_item_pull_port  -     @1019
+      monitor              axi_monitor             -     @852 
+        ap                 uvm_analysis_port       -     @861 
+      sequencer            axi_sequencer           -     @873 
+        rsp_export         uvm_analysis_export     -     @882 
+        seq_item_export    uvm_seq_item_pull_imp   -     @1000
+        arbitration_queue  array                   0     -    
+        lock_queue         array                   0     -    
+        num_last_reqs      integral                32    'd1  
+        num_last_rsps      integral                32    'd1  
+    agent_2                axi_agent               -     @609 
+      ap                   uvm_analysis_port       -     @618 
+      driver               axi_driver              -     @1209
+        rsp_port           uvm_analysis_port       -     @1228
+        seq_item_port      uvm_seq_item_pull_port  -     @1218
+      monitor              axi_monitor             -     @1051
+        ap                 uvm_analysis_port       -     @1060
+      sequencer            axi_sequencer           -     @1072
+        rsp_export         uvm_analysis_export     -     @1081
+        seq_item_export    uvm_seq_item_pull_imp   -     @1199
+        arbitration_queue  array                   0     -    
+        lock_queue         array                   0     -    
+        num_last_reqs      integral                32    'd1  
+        num_last_rsps      integral                32    'd1  
+    agent_3                axi_agent               -     @630 
+      ap                   uvm_analysis_port       -     @639 
+      driver               axi_driver              -     @1408
+        rsp_port           uvm_analysis_port       -     @1427
+        seq_item_port      uvm_seq_item_pull_port  -     @1417
+      monitor              axi_monitor             -     @1250
+        ap                 uvm_analysis_port       -     @1259
+      sequencer            axi_sequencer           -     @1271
+        rsp_export         uvm_analysis_export     -     @1280
+        seq_item_export    uvm_seq_item_pull_imp   -     @1398
+        arbitration_queue  array                   0     -    
+        lock_queue         array                   0     -    
+        num_last_reqs      integral                32    'd1  
+        num_last_rsps      integral                32    'd1  
+    coverage_collector     axi_coverage            -     @407 
+      analysis_imp         uvm_analysis_imp        -     @416 
+    scoreboard             axi_scoreboard          -     @388 
+      analysis_export      uvm_analysis_imp        -     @397 
+    virtual_seqr           axi_virtual_sequencer   -     @426 
+      rsp_export           uvm_analysis_export     -     @435 
+      seq_item_export      uvm_seq_item_pull_imp   -     @553 
+      arbitration_queue    array                   0     -    
+      lock_queue           array                   0     -    
+      num_last_reqs        integral                32    'd1  
+      num_last_rsps        integral                32    'd1  
+--------------------------------------------------------------
+
+UVM_INFO C:Xilÿÿÿ‚5.1Vivadodata/system_verilog/uvm_1.2/xlnx_uvm_package.sv(20867) @ 0.00 ns: reporter [UVM/COMP/NAMECHECK] This implementation of the component name checks requires DPI to be enabled
+UVM_INFO ../../../../../verification/axi/uvm/sequences/axi_virtual_seq.svh(110) @ 0.00 ns: uvm_test_top.env.virtual_seqr@@master_virtual_sequence [VSEQ] PHASE 1: MEMORY INITIALIZATION
+RESET_RELEASED TIME=100.00 ns
+UVM_INFO ../../../../../verification/axi/uvm/sequences/axi_init_seq.svh(64) @ 105080.00 ns: uvm_test_top.env.agent_0.sequencer@@init_0 [INIT_PASS] PORT=0 WORDS=2048 BURSTS=128
+UVM_INFO ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(158) @ 105080.00 ns: uvm_test_top.env.agent_0.sequencer@@init_0 [SEQUENCE_REPORT] PORT=0 SENT=128 RECEIVED=128
+UVM_INFO ../../../../../verification/axi/uvm/sequences/axi_init_seq.svh(64) @ 105090.00 ns: uvm_test_top.env.agent_1.sequencer@@init_1 [INIT_PASS] PORT=1 WORDS=2048 BURSTS=128
+UVM_INFO ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(158) @ 105090.00 ns: uvm_test_top.env.agent_1.sequencer@@init_1 [SEQUENCE_REPORT] PORT=1 SENT=128 RECEIVED=128
+UVM_INFO ../../../../../verification/axi/uvm/sequences/axi_init_seq.svh(64) @ 105100.00 ns: uvm_test_top.env.agent_2.sequencer@@init_2 [INIT_PASS] PORT=2 WORDS=2048 BURSTS=128
+UVM_INFO ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(158) @ 105100.00 ns: uvm_test_top.env.agent_2.sequencer@@init_2 [SEQUENCE_REPORT] PORT=2 SENT=128 RECEIVED=128
+UVM_INFO ../../../../../verification/axi/uvm/sequences/axi_init_seq.svh(64) @ 105110.00 ns: uvm_test_top.env.agent_3.sequencer@@init_3 [INIT_PASS] PORT=3 WORDS=2048 BURSTS=128
+UVM_INFO ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(158) @ 105110.00 ns: uvm_test_top.env.agent_3.sequencer@@init_3 [SEQUENCE_REPORT] PORT=3 SENT=128 RECEIVED=128
+UVM_INFO ../../../../../verification/axi/uvm/sequences/axi_virtual_seq.svh(127) @ 105110.00 ns: uvm_test_top.env.virtual_seqr@@master_virtual_sequence [VSEQ] PHASE 2: CONSTRAINED RANDOM
+UVM_INFO ../../../../../verification/axi/uvm/sequences/axi_random_seq.svh(96) @ 130570.00 ns: uvm_test_top.env.agent_0.sequencer@@random_0 [RANDOM_SEQUENCE_DONE] PORT=0 WRITE_READ_PAIRS=16
+UVM_INFO ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(158) @ 130570.00 ns: uvm_test_top.env.agent_0.sequencer@@random_0 [SEQUENCE_REPORT] PORT=0 SENT=32 RECEIVED=32
+UVM_INFO ../../../../../verification/axi/uvm/sequences/axi_random_seq.svh(96) @ 133070.00 ns: uvm_test_top.env.agent_3.sequencer@@random_3 [RANDOM_SEQUENCE_DONE] PORT=3 WRITE_READ_PAIRS=16
+UVM_INFO ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(158) @ 133070.00 ns: uvm_test_top.env.agent_3.sequencer@@random_3 [SEQUENCE_REPORT] PORT=3 SENT=32 RECEIVED=32
+UVM_INFO ../../../../../verification/axi/uvm/sequences/axi_random_seq.svh(96) @ 133260.00 ns: uvm_test_top.env.agent_2.sequencer@@random_2 [RANDOM_SEQUENCE_DONE] PORT=2 WRITE_READ_PAIRS=16
+UVM_INFO ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(158) @ 133260.00 ns: uvm_test_top.env.agent_2.sequencer@@random_2 [SEQUENCE_REPORT] PORT=2 SENT=32 RECEIVED=32
+UVM_INFO ../../../../../verification/axi/uvm/sequences/axi_random_seq.svh(96) @ 135710.00 ns: uvm_test_top.env.agent_1.sequencer@@random_1 [RANDOM_SEQUENCE_DONE] PORT=1 WRITE_READ_PAIRS=16
+UVM_INFO ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(158) @ 135710.00 ns: uvm_test_top.env.agent_1.sequencer@@random_1 [SEQUENCE_REPORT] PORT=1 SENT=32 RECEIVED=32
+UVM_INFO ../../../../../verification/axi/uvm/sequences/axi_virtual_seq.svh(146) @ 135710.00 ns: uvm_test_top.env.virtual_seqr@@master_virtual_sequence [VSEQ] PHASE 3: OUTSTANDING STRESS
+UVM_INFO ../../../../../verification/axi/uvm/sequences/axi_stress_seq.svh(117) @ 201960.00 ns: uvm_test_top.env.agent_2.sequencer@@stress_2 [STRESS_SEQUENCE_DONE] PORT=2 MIXED_BURSTS=32 READBACK_BURSTS=256
+UVM_INFO ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(158) @ 201960.00 ns: uvm_test_top.env.agent_2.sequencer@@stress_2 [SEQUENCE_REPORT] PORT=2 SENT=288 RECEIVED=288
+UVM_INFO ../../../../../verification/axi/uvm/sequences/axi_stress_seq.svh(117) @ 202010.00 ns: uvm_test_top.env.agent_0.sequencer@@stress_0 [STRESS_SEQUENCE_DONE] PORT=0 MIXED_BURSTS=32 READBACK_BURSTS=256
+UVM_INFO ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(158) @ 202010.00 ns: uvm_test_top.env.agent_0.sequencer@@stress_0 [SEQUENCE_REPORT] PORT=0 SENT=288 RECEIVED=288
+UVM_INFO ../../../../../verification/axi/uvm/sequences/axi_stress_seq.svh(117) @ 202020.00 ns: uvm_test_top.env.agent_1.sequencer@@stress_1 [STRESS_SEQUENCE_DONE] PORT=1 MIXED_BURSTS=32 READBACK_BURSTS=256
+UVM_INFO ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(158) @ 202020.00 ns: uvm_test_top.env.agent_1.sequencer@@stress_1 [SEQUENCE_REPORT] PORT=1 SENT=288 RECEIVED=288
+UVM_INFO ../../../../../verification/axi/uvm/sequences/axi_stress_seq.svh(117) @ 202390.00 ns: uvm_test_top.env.agent_3.sequencer@@stress_3 [STRESS_SEQUENCE_DONE] PORT=3 MIXED_BURSTS=32 READBACK_BURSTS=256
+UVM_INFO ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(158) @ 202390.00 ns: uvm_test_top.env.agent_3.sequencer@@stress_3 [SEQUENCE_REPORT] PORT=3 SENT=288 RECEIVED=288
+UVM_INFO ../../../../../verification/axi/uvm/sequences/axi_virtual_seq.svh(165) @ 202390.00 ns: uvm_test_top.env.virtual_seqr@@master_virtual_sequence [VSEQ] PHASE 4: ERROR INJECTION
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 202465.00 ns: uvm_test_top.env.agent_0.driver [R_RESP] PORT=0 OP= READ ID=0 ADDR=00008000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 202465.00 ns: uvm_test_top.env.agent_0.monitor [MON_RRESP] PORT=0 OP= READ ID=0 ADDR=00008000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 202505.00 ns: uvm_test_top.env.agent_0.driver [R_RESP] PORT=0 OP= READ ID=0 ADDR=00008000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 202505.00 ns: uvm_test_top.env.agent_0.monitor [MON_RRESP] PORT=0 OP= READ ID=0 ADDR=00008000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 202545.00 ns: uvm_test_top.env.agent_0.driver [R_RESP] PORT=0 OP= READ ID=0 ADDR=00008000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 202545.00 ns: uvm_test_top.env.agent_0.monitor [MON_RRESP] PORT=0 OP= READ ID=0 ADDR=00008000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 202585.00 ns: uvm_test_top.env.agent_0.driver [R_RESP] PORT=0 OP= READ ID=0 ADDR=00008000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 202585.00 ns: uvm_test_top.env.agent_0.monitor [MON_RRESP] PORT=0 OP= READ ID=0 ADDR=00008000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(359) @ 202585.00 ns: uvm_test_top.env.scoreboard [SCB_RESPONSE] PORT=0 ADDR=00008000 EXPECTED=11 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 202585.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=0 BEAT=0 EXPECTED=11 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 202585.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=0 BEAT=1 EXPECTED=11 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 202585.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=0 BEAT=2 EXPECTED=11 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 202585.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=0 BEAT=3 EXPECTED=11 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(82) @ 202590.00 ns: uvm_test_top.env.agent_0.sequencer@@errors_0 [SEQ_RESPONSE] PORT=0 OP= READ ID=0 ADDR=00008000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=20
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(338) @ 202605.00 ns: uvm_test_top.env.agent_2.driver [B_RESP] PORT=2 OP=WRITE ID=0 ADDR=00008000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(200) @ 202605.00 ns: uvm_test_top.env.agent_2.monitor [MON_BRESP] PORT=2 OP=WRITE ID=0 ADDR=00008000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=18
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(359) @ 202605.00 ns: uvm_test_top.env.scoreboard [SCB_RESPONSE] PORT=2 ADDR=00008000 EXPECTED=11 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(82) @ 202610.00 ns: uvm_test_top.env.agent_2.sequencer@@errors_2 [SEQ_RESPONSE] PORT=2 OP=WRITE ID=0 ADDR=00008000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=22
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 202625.00 ns: uvm_test_top.env.agent_2.monitor [MON_RRESP] PORT=2 OP= READ ID=0 ADDR=00008000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 202625.00 ns: uvm_test_top.env.agent_2.driver [R_RESP] PORT=2 OP= READ ID=0 ADDR=00008000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(338) @ 202735.00 ns: uvm_test_top.env.agent_1.driver [B_RESP] PORT=1 OP=WRITE ID=0 ADDR=00008000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(200) @ 202735.00 ns: uvm_test_top.env.agent_1.monitor [MON_BRESP] PORT=1 OP=WRITE ID=0 ADDR=00008000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=27
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(359) @ 202735.00 ns: uvm_test_top.env.scoreboard [SCB_RESPONSE] PORT=1 ADDR=00008000 EXPECTED=11 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(82) @ 202740.00 ns: uvm_test_top.env.agent_1.sequencer@@errors_1 [SEQ_RESPONSE] PORT=1 OP=WRITE ID=0 ADDR=00008000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=35
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 202745.00 ns: uvm_test_top.env.agent_2.driver [R_RESP] PORT=2 OP= READ ID=0 ADDR=00008000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 202745.00 ns: uvm_test_top.env.agent_2.monitor [MON_RRESP] PORT=2 OP= READ ID=0 ADDR=00008000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 202755.00 ns: uvm_test_top.env.agent_1.monitor [MON_RRESP] PORT=1 OP= READ ID=0 ADDR=00008000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 202755.00 ns: uvm_test_top.env.agent_1.driver [R_RESP] PORT=1 OP= READ ID=0 ADDR=00008000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(338) @ 202795.00 ns: uvm_test_top.env.agent_3.driver [B_RESP] PORT=3 OP=WRITE ID=0 ADDR=00008000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(200) @ 202795.00 ns: uvm_test_top.env.agent_3.monitor [MON_BRESP] PORT=3 OP=WRITE ID=0 ADDR=00008000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=33
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(359) @ 202795.00 ns: uvm_test_top.env.scoreboard [SCB_RESPONSE] PORT=3 ADDR=00008000 EXPECTED=11 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(82) @ 202800.00 ns: uvm_test_top.env.agent_3.sequencer@@errors_3 [SEQ_RESPONSE] PORT=3 OP=WRITE ID=0 ADDR=00008000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=41
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 202815.00 ns: uvm_test_top.env.agent_3.monitor [MON_RRESP] PORT=3 OP= READ ID=0 ADDR=00008000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 202815.00 ns: uvm_test_top.env.agent_3.driver [R_RESP] PORT=3 OP= READ ID=0 ADDR=00008000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 202845.00 ns: uvm_test_top.env.agent_1.driver [R_RESP] PORT=1 OP= READ ID=0 ADDR=00008000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 202845.00 ns: uvm_test_top.env.agent_1.monitor [MON_RRESP] PORT=1 OP= READ ID=0 ADDR=00008000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 202865.00 ns: uvm_test_top.env.agent_2.driver [R_RESP] PORT=2 OP= READ ID=0 ADDR=00008000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 202865.00 ns: uvm_test_top.env.agent_2.monitor [MON_RRESP] PORT=2 OP= READ ID=0 ADDR=00008000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(338) @ 202895.00 ns: uvm_test_top.env.agent_0.driver [B_RESP] PORT=0 OP=WRITE ID=0 ADDR=00008000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(200) @ 202895.00 ns: uvm_test_top.env.agent_0.monitor [MON_BRESP] PORT=0 OP=WRITE ID=0 ADDR=00008000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=45
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(359) @ 202895.00 ns: uvm_test_top.env.scoreboard [SCB_RESPONSE] PORT=0 ADDR=00008000 EXPECTED=11 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(82) @ 202900.00 ns: uvm_test_top.env.agent_0.sequencer@@errors_0 [SEQ_RESPONSE] PORT=0 OP=WRITE ID=0 ADDR=00008000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=51
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 202915.00 ns: uvm_test_top.env.agent_0.driver [R_RESP] PORT=0 OP= READ ID=0 ADDR=00000001 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 202915.00 ns: uvm_test_top.env.agent_0.monitor [MON_RRESP] PORT=0 OP= READ ID=0 ADDR=00000001 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 202935.00 ns: uvm_test_top.env.agent_1.driver [R_RESP] PORT=1 OP= READ ID=0 ADDR=00008000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 202935.00 ns: uvm_test_top.env.agent_1.monitor [MON_RRESP] PORT=1 OP= READ ID=0 ADDR=00008000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 202955.00 ns: uvm_test_top.env.agent_3.driver [R_RESP] PORT=3 OP= READ ID=0 ADDR=00008000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 202955.00 ns: uvm_test_top.env.agent_3.monitor [MON_RRESP] PORT=3 OP= READ ID=0 ADDR=00008000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 202985.00 ns: uvm_test_top.env.agent_2.driver [R_RESP] PORT=2 OP= READ ID=0 ADDR=00008000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 202985.00 ns: uvm_test_top.env.agent_2.monitor [MON_RRESP] PORT=2 OP= READ ID=0 ADDR=00008000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(359) @ 202985.00 ns: uvm_test_top.env.scoreboard [SCB_RESPONSE] PORT=2 ADDR=00008000 EXPECTED=11 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 202985.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=2 BEAT=0 EXPECTED=11 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 202985.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=2 BEAT=1 EXPECTED=11 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 202985.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=2 BEAT=2 EXPECTED=11 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 202985.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=2 BEAT=3 EXPECTED=11 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(82) @ 202990.00 ns: uvm_test_top.env.agent_2.sequencer@@errors_2 [SEQ_RESPONSE] PORT=2 OP= READ ID=0 ADDR=00008000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=60
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 203025.00 ns: uvm_test_top.env.agent_1.driver [R_RESP] PORT=1 OP= READ ID=0 ADDR=00008000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 203025.00 ns: uvm_test_top.env.agent_1.monitor [MON_RRESP] PORT=1 OP= READ ID=0 ADDR=00008000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(359) @ 203025.00 ns: uvm_test_top.env.scoreboard [SCB_RESPONSE] PORT=1 ADDR=00008000 EXPECTED=11 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 203025.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=1 BEAT=0 EXPECTED=11 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 203025.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=1 BEAT=1 EXPECTED=11 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 203025.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=1 BEAT=2 EXPECTED=11 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 203025.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=1 BEAT=3 EXPECTED=11 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 203025.00 ns: uvm_test_top.env.agent_0.driver [R_RESP] PORT=0 OP= READ ID=0 ADDR=00000001 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 203025.00 ns: uvm_test_top.env.agent_0.monitor [MON_RRESP] PORT=0 OP= READ ID=0 ADDR=00000001 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(82) @ 203030.00 ns: uvm_test_top.env.agent_1.sequencer@@errors_1 [SEQ_RESPONSE] PORT=1 OP= READ ID=0 ADDR=00008000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=64
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 203095.00 ns: uvm_test_top.env.agent_3.driver [R_RESP] PORT=3 OP= READ ID=0 ADDR=00008000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 203095.00 ns: uvm_test_top.env.agent_3.monitor [MON_RRESP] PORT=3 OP= READ ID=0 ADDR=00008000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 203135.00 ns: uvm_test_top.env.agent_0.driver [R_RESP] PORT=0 OP= READ ID=0 ADDR=00000001 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 203135.00 ns: uvm_test_top.env.agent_0.monitor [MON_RRESP] PORT=0 OP= READ ID=0 ADDR=00000001 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 203235.00 ns: uvm_test_top.env.agent_3.driver [R_RESP] PORT=3 OP= READ ID=0 ADDR=00008000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 203235.00 ns: uvm_test_top.env.agent_3.monitor [MON_RRESP] PORT=3 OP= READ ID=0 ADDR=00008000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(359) @ 203235.00 ns: uvm_test_top.env.scoreboard [SCB_RESPONSE] PORT=3 ADDR=00008000 EXPECTED=11 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 203235.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=3 BEAT=0 EXPECTED=11 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 203235.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=3 BEAT=1 EXPECTED=11 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 203235.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=3 BEAT=2 EXPECTED=11 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 203235.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=3 BEAT=3 EXPECTED=11 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(82) @ 203240.00 ns: uvm_test_top.env.agent_3.sequencer@@errors_3 [SEQ_RESPONSE] PORT=3 OP= READ ID=0 ADDR=00008000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=85
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 203245.00 ns: uvm_test_top.env.agent_0.driver [R_RESP] PORT=0 OP= READ ID=0 ADDR=00000001 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 203245.00 ns: uvm_test_top.env.agent_0.monitor [MON_RRESP] PORT=0 OP= READ ID=0 ADDR=00000001 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(359) @ 203245.00 ns: uvm_test_top.env.scoreboard [SCB_RESPONSE] PORT=0 ADDR=00000001 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 203245.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=0 BEAT=0 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 203245.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=0 BEAT=1 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 203245.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=0 BEAT=2 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 203245.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=0 BEAT=3 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(82) @ 203250.00 ns: uvm_test_top.env.agent_0.sequencer@@errors_0 [SEQ_RESPONSE] PORT=0 OP= READ ID=0 ADDR=00000001 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=86
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(338) @ 203315.00 ns: uvm_test_top.env.agent_1.driver [B_RESP] PORT=1 OP=WRITE ID=0 ADDR=00002001 BEATS=4 BANK=0 ROW=256 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(200) @ 203315.00 ns: uvm_test_top.env.agent_1.monitor [MON_BRESP] PORT=1 OP=WRITE ID=0 ADDR=00002001 BEATS=4 BANK=0 ROW=256 RESP=0 LATENCY=81
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(359) @ 203315.00 ns: uvm_test_top.env.scoreboard [SCB_RESPONSE] PORT=1 ADDR=00002001 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(82) @ 203320.00 ns: uvm_test_top.env.agent_1.sequencer@@errors_1 [SEQ_RESPONSE] PORT=1 OP=WRITE ID=0 ADDR=00002001 BEATS=4 BANK=0 ROW=256 RESP=0 LATENCY=93
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(338) @ 203325.00 ns: uvm_test_top.env.agent_2.driver [B_RESP] PORT=2 OP=WRITE ID=0 ADDR=00004001 BEATS=4 BANK=0 ROW=512 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(200) @ 203325.00 ns: uvm_test_top.env.agent_2.monitor [MON_BRESP] PORT=2 OP=WRITE ID=0 ADDR=00004001 BEATS=4 BANK=0 ROW=512 RESP=0 LATENCY=87
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(359) @ 203325.00 ns: uvm_test_top.env.scoreboard [SCB_RESPONSE] PORT=2 ADDR=00004001 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(82) @ 203330.00 ns: uvm_test_top.env.agent_2.sequencer@@errors_2 [SEQ_RESPONSE] PORT=2 OP=WRITE ID=0 ADDR=00004001 BEATS=4 BANK=0 ROW=512 RESP=0 LATENCY=94
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 203335.00 ns: uvm_test_top.env.agent_1.monitor [MON_RRESP] PORT=1 OP= READ ID=0 ADDR=00002001 BEATS=4 BANK=0 ROW=256 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 203335.00 ns: uvm_test_top.env.agent_1.driver [R_RESP] PORT=1 OP= READ ID=0 ADDR=00002001 BEATS=4 BANK=0 ROW=256 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 203345.00 ns: uvm_test_top.env.agent_2.monitor [MON_RRESP] PORT=2 OP= READ ID=0 ADDR=00004001 BEATS=4 BANK=0 ROW=512 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 203345.00 ns: uvm_test_top.env.agent_2.driver [R_RESP] PORT=2 OP= READ ID=0 ADDR=00004001 BEATS=4 BANK=0 ROW=512 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 203375.00 ns: uvm_test_top.env.agent_2.driver [R_RESP] PORT=2 OP= READ ID=0 ADDR=00004001 BEATS=4 BANK=0 ROW=512 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 203375.00 ns: uvm_test_top.env.agent_2.monitor [MON_RRESP] PORT=2 OP= READ ID=0 ADDR=00004001 BEATS=4 BANK=0 ROW=512 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 203375.00 ns: uvm_test_top.env.agent_1.driver [R_RESP] PORT=1 OP= READ ID=0 ADDR=00002001 BEATS=4 BANK=0 ROW=256 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 203375.00 ns: uvm_test_top.env.agent_1.monitor [MON_RRESP] PORT=1 OP= READ ID=0 ADDR=00002001 BEATS=4 BANK=0 ROW=256 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 203405.00 ns: uvm_test_top.env.agent_2.driver [R_RESP] PORT=2 OP= READ ID=0 ADDR=00004001 BEATS=4 BANK=0 ROW=512 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 203405.00 ns: uvm_test_top.env.agent_2.monitor [MON_RRESP] PORT=2 OP= READ ID=0 ADDR=00004001 BEATS=4 BANK=0 ROW=512 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 203415.00 ns: uvm_test_top.env.agent_1.driver [R_RESP] PORT=1 OP= READ ID=0 ADDR=00002001 BEATS=4 BANK=0 ROW=256 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 203415.00 ns: uvm_test_top.env.agent_1.monitor [MON_RRESP] PORT=1 OP= READ ID=0 ADDR=00002001 BEATS=4 BANK=0 ROW=256 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 203435.00 ns: uvm_test_top.env.agent_2.driver [R_RESP] PORT=2 OP= READ ID=0 ADDR=00004001 BEATS=4 BANK=0 ROW=512 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 203435.00 ns: uvm_test_top.env.agent_2.monitor [MON_RRESP] PORT=2 OP= READ ID=0 ADDR=00004001 BEATS=4 BANK=0 ROW=512 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(359) @ 203435.00 ns: uvm_test_top.env.scoreboard [SCB_RESPONSE] PORT=2 ADDR=00004001 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 203435.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=2 BEAT=0 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 203435.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=2 BEAT=1 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 203435.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=2 BEAT=2 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 203435.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=2 BEAT=3 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(82) @ 203440.00 ns: uvm_test_top.env.agent_2.sequencer@@errors_2 [SEQ_RESPONSE] PORT=2 OP= READ ID=0 ADDR=00004001 BEATS=4 BANK=0 ROW=512 RESP=0 LATENCY=105
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(338) @ 203445.00 ns: uvm_test_top.env.agent_0.driver [B_RESP] PORT=0 OP=WRITE ID=0 ADDR=00000001 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(200) @ 203445.00 ns: uvm_test_top.env.agent_0.monitor [MON_BRESP] PORT=0 OP=WRITE ID=0 ADDR=00000001 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=96
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(359) @ 203445.00 ns: uvm_test_top.env.scoreboard [SCB_RESPONSE] PORT=0 ADDR=00000001 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(82) @ 203450.00 ns: uvm_test_top.env.agent_0.sequencer@@errors_0 [SEQ_RESPONSE] PORT=0 OP=WRITE ID=0 ADDR=00000001 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=106
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 203455.00 ns: uvm_test_top.env.agent_1.driver [R_RESP] PORT=1 OP= READ ID=0 ADDR=00002001 BEATS=4 BANK=0 ROW=256 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 203455.00 ns: uvm_test_top.env.agent_1.monitor [MON_RRESP] PORT=1 OP= READ ID=0 ADDR=00002001 BEATS=4 BANK=0 ROW=256 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(359) @ 203455.00 ns: uvm_test_top.env.scoreboard [SCB_RESPONSE] PORT=1 ADDR=00002001 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 203455.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=1 BEAT=0 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 203455.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=1 BEAT=1 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 203455.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=1 BEAT=2 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 203455.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=1 BEAT=3 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(82) @ 203460.00 ns: uvm_test_top.env.agent_1.sequencer@@errors_1 [SEQ_RESPONSE] PORT=1 OP= READ ID=0 ADDR=00002001 BEATS=4 BANK=0 ROW=256 RESP=0 LATENCY=107
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 203465.00 ns: uvm_test_top.env.agent_0.monitor [MON_RRESP] PORT=0 OP= READ ID=0 ADDR=00000ffc BEATS=4 BANK=7 ROW=127 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 203465.00 ns: uvm_test_top.env.agent_0.driver [R_RESP] PORT=0 OP= READ ID=0 ADDR=00000ffc BEATS=4 BANK=7 ROW=127 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(338) @ 203615.00 ns: uvm_test_top.env.agent_3.driver [B_RESP] PORT=3 OP=WRITE ID=0 ADDR=00006001 BEATS=4 BANK=0 ROW=768 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(200) @ 203615.00 ns: uvm_test_top.env.agent_3.monitor [MON_BRESP] PORT=3 OP=WRITE ID=0 ADDR=00006001 BEATS=4 BANK=0 ROW=768 RESP=0 LATENCY=112
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(359) @ 203615.00 ns: uvm_test_top.env.scoreboard [SCB_RESPONSE] PORT=3 ADDR=00006001 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 203615.00 ns: uvm_test_top.env.agent_0.driver [R_RESP] PORT=0 OP= READ ID=0 ADDR=00000ffc BEATS=4 BANK=7 ROW=127 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 203615.00 ns: uvm_test_top.env.agent_0.monitor [MON_RRESP] PORT=0 OP= READ ID=0 ADDR=00000ffc BEATS=4 BANK=7 ROW=127 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(82) @ 203620.00 ns: uvm_test_top.env.agent_3.sequencer@@errors_3 [SEQ_RESPONSE] PORT=3 OP=WRITE ID=0 ADDR=00006001 BEATS=4 BANK=0 ROW=768 RESP=0 LATENCY=123
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 203635.00 ns: uvm_test_top.env.agent_3.driver [R_RESP] PORT=3 OP= READ ID=0 ADDR=00006001 BEATS=4 BANK=0 ROW=768 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 203635.00 ns: uvm_test_top.env.agent_3.monitor [MON_RRESP] PORT=3 OP= READ ID=0 ADDR=00006001 BEATS=4 BANK=0 ROW=768 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 203675.00 ns: uvm_test_top.env.agent_3.driver [R_RESP] PORT=3 OP= READ ID=0 ADDR=00006001 BEATS=4 BANK=0 ROW=768 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 203675.00 ns: uvm_test_top.env.agent_3.monitor [MON_RRESP] PORT=3 OP= READ ID=0 ADDR=00006001 BEATS=4 BANK=0 ROW=768 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(338) @ 203695.00 ns: uvm_test_top.env.agent_1.driver [B_RESP] PORT=1 OP=WRITE ID=0 ADDR=00002ffc BEATS=4 BANK=7 ROW=383 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(200) @ 203695.00 ns: uvm_test_top.env.agent_1.monitor [MON_BRESP] PORT=1 OP=WRITE ID=0 ADDR=00002ffc BEATS=4 BANK=7 ROW=383 RESP=0 LATENCY=114
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(359) @ 203695.00 ns: uvm_test_top.env.scoreboard [SCB_RESPONSE] PORT=1 ADDR=00002ffc EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(82) @ 203700.00 ns: uvm_test_top.env.agent_1.sequencer@@errors_1 [SEQ_RESPONSE] PORT=1 OP=WRITE ID=0 ADDR=00002ffc BEATS=4 BANK=7 ROW=383 RESP=0 LATENCY=131
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 203715.00 ns: uvm_test_top.env.agent_3.driver [R_RESP] PORT=3 OP= READ ID=0 ADDR=00006001 BEATS=4 BANK=0 ROW=768 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 203715.00 ns: uvm_test_top.env.agent_3.monitor [MON_RRESP] PORT=3 OP= READ ID=0 ADDR=00006001 BEATS=4 BANK=0 ROW=768 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 203715.00 ns: uvm_test_top.env.agent_1.driver [R_RESP] PORT=1 OP= READ ID=0 ADDR=00002ffc BEATS=4 BANK=7 ROW=383 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 203715.00 ns: uvm_test_top.env.agent_1.monitor [MON_RRESP] PORT=1 OP= READ ID=0 ADDR=00002ffc BEATS=4 BANK=7 ROW=383 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 203755.00 ns: uvm_test_top.env.agent_3.driver [R_RESP] PORT=3 OP= READ ID=0 ADDR=00006001 BEATS=4 BANK=0 ROW=768 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 203755.00 ns: uvm_test_top.env.agent_3.monitor [MON_RRESP] PORT=3 OP= READ ID=0 ADDR=00006001 BEATS=4 BANK=0 ROW=768 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(359) @ 203755.00 ns: uvm_test_top.env.scoreboard [SCB_RESPONSE] PORT=3 ADDR=00006001 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 203755.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=3 BEAT=0 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 203755.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=3 BEAT=1 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 203755.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=3 BEAT=2 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 203755.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=3 BEAT=3 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(82) @ 203760.00 ns: uvm_test_top.env.agent_3.sequencer@@errors_3 [SEQ_RESPONSE] PORT=3 OP= READ ID=0 ADDR=00006001 BEATS=4 BANK=0 ROW=768 RESP=0 LATENCY=137
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 203765.00 ns: uvm_test_top.env.agent_0.driver [R_RESP] PORT=0 OP= READ ID=0 ADDR=00000ffc BEATS=4 BANK=7 ROW=127 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 203765.00 ns: uvm_test_top.env.agent_0.monitor [MON_RRESP] PORT=0 OP= READ ID=0 ADDR=00000ffc BEATS=4 BANK=7 ROW=127 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(338) @ 203805.00 ns: uvm_test_top.env.agent_2.driver [B_RESP] PORT=2 OP=WRITE ID=0 ADDR=00004ffc BEATS=4 BANK=7 ROW=639 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(200) @ 203805.00 ns: uvm_test_top.env.agent_2.monitor [MON_BRESP] PORT=2 OP=WRITE ID=0 ADDR=00004ffc BEATS=4 BANK=7 ROW=639 RESP=0 LATENCY=125
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(359) @ 203805.00 ns: uvm_test_top.env.scoreboard [SCB_RESPONSE] PORT=2 ADDR=00004ffc EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(82) @ 203810.00 ns: uvm_test_top.env.agent_2.sequencer@@errors_2 [SEQ_RESPONSE] PORT=2 OP=WRITE ID=0 ADDR=00004ffc BEATS=4 BANK=7 ROW=639 RESP=0 LATENCY=142
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 203825.00 ns: uvm_test_top.env.agent_2.driver [R_RESP] PORT=2 OP= READ ID=0 ADDR=00004ffc BEATS=4 BANK=7 ROW=639 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 203825.00 ns: uvm_test_top.env.agent_2.monitor [MON_RRESP] PORT=2 OP= READ ID=0 ADDR=00004ffc BEATS=4 BANK=7 ROW=639 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 203875.00 ns: uvm_test_top.env.agent_1.driver [R_RESP] PORT=1 OP= READ ID=0 ADDR=00002ffc BEATS=4 BANK=7 ROW=383 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 203875.00 ns: uvm_test_top.env.agent_1.monitor [MON_RRESP] PORT=1 OP= READ ID=0 ADDR=00002ffc BEATS=4 BANK=7 ROW=383 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 203915.00 ns: uvm_test_top.env.agent_2.driver [R_RESP] PORT=2 OP= READ ID=0 ADDR=00004ffc BEATS=4 BANK=7 ROW=639 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 203915.00 ns: uvm_test_top.env.agent_2.monitor [MON_RRESP] PORT=2 OP= READ ID=0 ADDR=00004ffc BEATS=4 BANK=7 ROW=639 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 203915.00 ns: uvm_test_top.env.agent_0.driver [R_RESP] PORT=0 OP= READ ID=0 ADDR=00000ffc BEATS=4 BANK=7 ROW=127 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 203915.00 ns: uvm_test_top.env.agent_0.monitor [MON_RRESP] PORT=0 OP= READ ID=0 ADDR=00000ffc BEATS=4 BANK=7 ROW=127 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(359) @ 203915.00 ns: uvm_test_top.env.scoreboard [SCB_RESPONSE] PORT=0 ADDR=00000ffc EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 203915.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=0 BEAT=0 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 203915.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=0 BEAT=1 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 203915.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=0 BEAT=2 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 203915.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=0 BEAT=3 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(82) @ 203920.00 ns: uvm_test_top.env.agent_0.sequencer@@errors_0 [SEQ_RESPONSE] PORT=0 OP= READ ID=0 ADDR=00000ffc BEATS=4 BANK=7 ROW=127 RESP=0 LATENCY=153
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 204005.00 ns: uvm_test_top.env.agent_2.driver [R_RESP] PORT=2 OP= READ ID=0 ADDR=00004ffc BEATS=4 BANK=7 ROW=639 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 204005.00 ns: uvm_test_top.env.agent_2.monitor [MON_RRESP] PORT=2 OP= READ ID=0 ADDR=00004ffc BEATS=4 BANK=7 ROW=639 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 204035.00 ns: uvm_test_top.env.agent_1.driver [R_RESP] PORT=1 OP= READ ID=0 ADDR=00002ffc BEATS=4 BANK=7 ROW=383 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 204035.00 ns: uvm_test_top.env.agent_1.monitor [MON_RRESP] PORT=1 OP= READ ID=0 ADDR=00002ffc BEATS=4 BANK=7 ROW=383 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(338) @ 204095.00 ns: uvm_test_top.env.agent_3.driver [B_RESP] PORT=3 OP=WRITE ID=0 ADDR=00006ffc BEATS=4 BANK=7 ROW=895 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(200) @ 204095.00 ns: uvm_test_top.env.agent_3.monitor [MON_BRESP] PORT=3 OP=WRITE ID=0 ADDR=00006ffc BEATS=4 BANK=7 ROW=895 RESP=0 LATENCY=155
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(359) @ 204095.00 ns: uvm_test_top.env.scoreboard [SCB_RESPONSE] PORT=3 ADDR=00006ffc EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 204095.00 ns: uvm_test_top.env.agent_2.driver [R_RESP] PORT=2 OP= READ ID=0 ADDR=00004ffc BEATS=4 BANK=7 ROW=639 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 204095.00 ns: uvm_test_top.env.agent_2.monitor [MON_RRESP] PORT=2 OP= READ ID=0 ADDR=00004ffc BEATS=4 BANK=7 ROW=639 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(359) @ 204095.00 ns: uvm_test_top.env.scoreboard [SCB_RESPONSE] PORT=2 ADDR=00004ffc EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 204095.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=2 BEAT=0 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 204095.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=2 BEAT=1 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 204095.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=2 BEAT=2 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 204095.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=2 BEAT=3 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(82) @ 204100.00 ns: uvm_test_top.env.agent_3.sequencer@@errors_3 [SEQ_RESPONSE] PORT=3 OP=WRITE ID=0 ADDR=00006ffc BEATS=4 BANK=7 ROW=895 RESP=0 LATENCY=171
+UVM_ERROR ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(82) @ 204100.00 ns: uvm_test_top.env.agent_2.sequencer@@errors_2 [SEQ_RESPONSE] PORT=2 OP= READ ID=0 ADDR=00004ffc BEATS=4 BANK=7 ROW=639 RESP=0 LATENCY=171
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 204115.00 ns: uvm_test_top.env.agent_3.driver [R_RESP] PORT=3 OP= READ ID=0 ADDR=00006ffc BEATS=4 BANK=7 ROW=895 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 204115.00 ns: uvm_test_top.env.agent_3.monitor [MON_RRESP] PORT=3 OP= READ ID=0 ADDR=00006ffc BEATS=4 BANK=7 ROW=895 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(338) @ 204165.00 ns: uvm_test_top.env.agent_0.driver [B_RESP] PORT=0 OP=WRITE ID=0 ADDR=00000ffc BEATS=4 BANK=7 ROW=127 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(200) @ 204165.00 ns: uvm_test_top.env.agent_0.monitor [MON_BRESP] PORT=0 OP=WRITE ID=0 ADDR=00000ffc BEATS=4 BANK=7 ROW=127 RESP=0 LATENCY=161
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(359) @ 204165.00 ns: uvm_test_top.env.scoreboard [SCB_RESPONSE] PORT=0 ADDR=00000ffc EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(82) @ 204170.00 ns: uvm_test_top.env.agent_0.sequencer@@errors_0 [SEQ_RESPONSE] PORT=0 OP=WRITE ID=0 ADDR=00000ffc BEATS=4 BANK=7 ROW=127 RESP=0 LATENCY=178
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 204185.00 ns: uvm_test_top.env.agent_0.driver [R_RESP] PORT=0 OP= READ ID=0 ADDR=00000000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 204185.00 ns: uvm_test_top.env.agent_0.monitor [MON_RRESP] PORT=0 OP= READ ID=0 ADDR=00000000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 204195.00 ns: uvm_test_top.env.agent_1.driver [R_RESP] PORT=1 OP= READ ID=0 ADDR=00002ffc BEATS=4 BANK=7 ROW=383 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 204195.00 ns: uvm_test_top.env.agent_1.monitor [MON_RRESP] PORT=1 OP= READ ID=0 ADDR=00002ffc BEATS=4 BANK=7 ROW=383 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(359) @ 204195.00 ns: uvm_test_top.env.scoreboard [SCB_RESPONSE] PORT=1 ADDR=00002ffc EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 204195.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=1 BEAT=0 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 204195.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=1 BEAT=1 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 204195.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=1 BEAT=2 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 204195.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=1 BEAT=3 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(82) @ 204200.00 ns: uvm_test_top.env.agent_1.sequencer@@errors_1 [SEQ_RESPONSE] PORT=1 OP= READ ID=0 ADDR=00002ffc BEATS=4 BANK=7 ROW=383 RESP=0 LATENCY=181
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 204215.00 ns: uvm_test_top.env.agent_3.driver [R_RESP] PORT=3 OP= READ ID=0 ADDR=00006ffc BEATS=4 BANK=7 ROW=895 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 204215.00 ns: uvm_test_top.env.agent_3.monitor [MON_RRESP] PORT=3 OP= READ ID=0 ADDR=00006ffc BEATS=4 BANK=7 ROW=895 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 204315.00 ns: uvm_test_top.env.agent_3.driver [R_RESP] PORT=3 OP= READ ID=0 ADDR=00006ffc BEATS=4 BANK=7 ROW=895 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 204315.00 ns: uvm_test_top.env.agent_3.monitor [MON_RRESP] PORT=3 OP= READ ID=0 ADDR=00006ffc BEATS=4 BANK=7 ROW=895 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 204355.00 ns: uvm_test_top.env.agent_0.driver [R_RESP] PORT=0 OP= READ ID=0 ADDR=00000000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 204355.00 ns: uvm_test_top.env.agent_0.monitor [MON_RRESP] PORT=0 OP= READ ID=0 ADDR=00000000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 204415.00 ns: uvm_test_top.env.agent_3.driver [R_RESP] PORT=3 OP= READ ID=0 ADDR=00006ffc BEATS=4 BANK=7 ROW=895 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 204415.00 ns: uvm_test_top.env.agent_3.monitor [MON_RRESP] PORT=3 OP= READ ID=0 ADDR=00006ffc BEATS=4 BANK=7 ROW=895 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(359) @ 204415.00 ns: uvm_test_top.env.scoreboard [SCB_RESPONSE] PORT=3 ADDR=00006ffc EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 204415.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=3 BEAT=0 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 204415.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=3 BEAT=1 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 204415.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=3 BEAT=2 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 204415.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=3 BEAT=3 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(82) @ 204420.00 ns: uvm_test_top.env.agent_3.sequencer@@errors_3 [SEQ_RESPONSE] PORT=3 OP= READ ID=0 ADDR=00006ffc BEATS=4 BANK=7 ROW=895 RESP=0 LATENCY=203
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(338) @ 204485.00 ns: uvm_test_top.env.agent_2.driver [B_RESP] PORT=2 OP=WRITE ID=0 ADDR=00004000 BEATS=4 BANK=0 ROW=512 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(200) @ 204485.00 ns: uvm_test_top.env.agent_2.monitor [MON_BRESP] PORT=2 OP=WRITE ID=0 ADDR=00004000 BEATS=4 BANK=0 ROW=512 RESP=0 LATENCY=182
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(359) @ 204485.00 ns: uvm_test_top.env.scoreboard [SCB_RESPONSE] PORT=2 ADDR=00004000 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(82) @ 204490.00 ns: uvm_test_top.env.agent_2.sequencer@@errors_2 [SEQ_RESPONSE] PORT=2 OP=WRITE ID=0 ADDR=00004000 BEATS=4 BANK=0 ROW=512 RESP=0 LATENCY=188
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 204505.00 ns: uvm_test_top.env.agent_2.driver [R_RESP] PORT=2 OP= READ ID=0 ADDR=00004000 BEATS=4 BANK=0 ROW=512 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 204505.00 ns: uvm_test_top.env.agent_2.monitor [MON_RRESP] PORT=2 OP= READ ID=0 ADDR=00004000 BEATS=4 BANK=0 ROW=512 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 204525.00 ns: uvm_test_top.env.agent_0.driver [R_RESP] PORT=0 OP= READ ID=0 ADDR=00000000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 204525.00 ns: uvm_test_top.env.agent_0.monitor [MON_RRESP] PORT=0 OP= READ ID=0 ADDR=00000000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(338) @ 204535.00 ns: uvm_test_top.env.agent_1.driver [B_RESP] PORT=1 OP=WRITE ID=0 ADDR=00002000 BEATS=4 BANK=0 ROW=256 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(200) @ 204535.00 ns: uvm_test_top.env.agent_1.monitor [MON_BRESP] PORT=1 OP=WRITE ID=0 ADDR=00002000 BEATS=4 BANK=0 ROW=256 RESP=0 LATENCY=170
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(359) @ 204535.00 ns: uvm_test_top.env.scoreboard [SCB_RESPONSE] PORT=1 ADDR=00002000 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(82) @ 204540.00 ns: uvm_test_top.env.agent_1.sequencer@@errors_1 [SEQ_RESPONSE] PORT=1 OP=WRITE ID=0 ADDR=00002000 BEATS=4 BANK=0 ROW=256 RESP=0 LATENCY=180
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 204555.00 ns: uvm_test_top.env.agent_1.driver [R_RESP] PORT=1 OP= READ ID=0 ADDR=00002000 BEATS=4 BANK=0 ROW=256 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 204555.00 ns: uvm_test_top.env.agent_1.monitor [MON_RRESP] PORT=1 OP= READ ID=0 ADDR=00002000 BEATS=4 BANK=0 ROW=256 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 204615.00 ns: uvm_test_top.env.agent_2.driver [R_RESP] PORT=2 OP= READ ID=0 ADDR=00004000 BEATS=4 BANK=0 ROW=512 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 204615.00 ns: uvm_test_top.env.agent_2.monitor [MON_RRESP] PORT=2 OP= READ ID=0 ADDR=00004000 BEATS=4 BANK=0 ROW=512 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 204615.00 ns: uvm_test_top.env.agent_1.driver [R_RESP] PORT=1 OP= READ ID=0 ADDR=00002000 BEATS=4 BANK=0 ROW=256 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 204615.00 ns: uvm_test_top.env.agent_1.monitor [MON_RRESP] PORT=1 OP= READ ID=0 ADDR=00002000 BEATS=4 BANK=0 ROW=256 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 204675.00 ns: uvm_test_top.env.agent_1.driver [R_RESP] PORT=1 OP= READ ID=0 ADDR=00002000 BEATS=4 BANK=0 ROW=256 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 204675.00 ns: uvm_test_top.env.agent_1.monitor [MON_RRESP] PORT=1 OP= READ ID=0 ADDR=00002000 BEATS=4 BANK=0 ROW=256 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(338) @ 204695.00 ns: uvm_test_top.env.agent_3.driver [B_RESP] PORT=3 OP=WRITE ID=0 ADDR=00006000 BEATS=4 BANK=0 ROW=768 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(200) @ 204695.00 ns: uvm_test_top.env.agent_3.monitor [MON_BRESP] PORT=3 OP=WRITE ID=0 ADDR=00006000 BEATS=4 BANK=0 ROW=768 RESP=0 LATENCY=180
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(359) @ 204695.00 ns: uvm_test_top.env.scoreboard [SCB_RESPONSE] PORT=3 ADDR=00006000 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 204695.00 ns: uvm_test_top.env.agent_0.driver [R_RESP] PORT=0 OP= READ ID=0 ADDR=00000000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 204695.00 ns: uvm_test_top.env.agent_0.monitor [MON_RRESP] PORT=0 OP= READ ID=0 ADDR=00000000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(359) @ 204695.00 ns: uvm_test_top.env.scoreboard [SCB_RESPONSE] PORT=0 ADDR=00000000 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 204695.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=0 BEAT=0 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 204695.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=0 BEAT=1 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 204695.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=0 BEAT=2 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 204695.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=0 BEAT=3 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(82) @ 204700.00 ns: uvm_test_top.env.agent_3.sequencer@@errors_3 [SEQ_RESPONSE] PORT=3 OP=WRITE ID=0 ADDR=00006000 BEATS=4 BANK=0 ROW=768 RESP=0 LATENCY=190
+UVM_ERROR ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(82) @ 204700.00 ns: uvm_test_top.env.agent_0.sequencer@@errors_0 [SEQ_RESPONSE] PORT=0 OP= READ ID=0 ADDR=00000000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=231
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 204715.00 ns: uvm_test_top.env.agent_3.driver [R_RESP] PORT=3 OP= READ ID=0 ADDR=00006000 BEATS=4 BANK=0 ROW=768 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 204715.00 ns: uvm_test_top.env.agent_3.monitor [MON_RRESP] PORT=3 OP= READ ID=0 ADDR=00006000 BEATS=4 BANK=0 ROW=768 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 204725.00 ns: uvm_test_top.env.agent_2.driver [R_RESP] PORT=2 OP= READ ID=0 ADDR=00004000 BEATS=4 BANK=0 ROW=512 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 204725.00 ns: uvm_test_top.env.agent_2.monitor [MON_RRESP] PORT=2 OP= READ ID=0 ADDR=00004000 BEATS=4 BANK=0 ROW=512 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 204735.00 ns: uvm_test_top.env.agent_1.driver [R_RESP] PORT=1 OP= READ ID=0 ADDR=00002000 BEATS=4 BANK=0 ROW=256 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 204735.00 ns: uvm_test_top.env.agent_1.monitor [MON_RRESP] PORT=1 OP= READ ID=0 ADDR=00002000 BEATS=4 BANK=0 ROW=256 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(359) @ 204735.00 ns: uvm_test_top.env.scoreboard [SCB_RESPONSE] PORT=1 ADDR=00002000 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 204735.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=1 BEAT=0 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 204735.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=1 BEAT=1 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 204735.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=1 BEAT=2 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 204735.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=1 BEAT=3 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(82) @ 204740.00 ns: uvm_test_top.env.agent_1.sequencer@@errors_1 [SEQ_RESPONSE] PORT=1 OP= READ ID=0 ADDR=00002000 BEATS=4 BANK=0 ROW=256 RESP=0 LATENCY=235
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 204835.00 ns: uvm_test_top.env.agent_3.driver [R_RESP] PORT=3 OP= READ ID=0 ADDR=00006000 BEATS=4 BANK=0 ROW=768 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 204835.00 ns: uvm_test_top.env.agent_3.monitor [MON_RRESP] PORT=3 OP= READ ID=0 ADDR=00006000 BEATS=4 BANK=0 ROW=768 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 204835.00 ns: uvm_test_top.env.agent_2.driver [R_RESP] PORT=2 OP= READ ID=0 ADDR=00004000 BEATS=4 BANK=0 ROW=512 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 204835.00 ns: uvm_test_top.env.agent_2.monitor [MON_RRESP] PORT=2 OP= READ ID=0 ADDR=00004000 BEATS=4 BANK=0 ROW=512 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(359) @ 204835.00 ns: uvm_test_top.env.scoreboard [SCB_RESPONSE] PORT=2 ADDR=00004000 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 204835.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=2 BEAT=0 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 204835.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=2 BEAT=1 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 204835.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=2 BEAT=2 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 204835.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=2 BEAT=3 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(82) @ 204840.00 ns: uvm_test_top.env.agent_2.sequencer@@errors_2 [SEQ_RESPONSE] PORT=2 OP= READ ID=0 ADDR=00004000 BEATS=4 BANK=0 ROW=512 RESP=0 LATENCY=245
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 204955.00 ns: uvm_test_top.env.agent_3.driver [R_RESP] PORT=3 OP= READ ID=0 ADDR=00006000 BEATS=4 BANK=0 ROW=768 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 204955.00 ns: uvm_test_top.env.agent_3.monitor [MON_RRESP] PORT=3 OP= READ ID=0 ADDR=00006000 BEATS=4 BANK=0 ROW=768 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(338) @ 204985.00 ns: uvm_test_top.env.agent_1.driver [B_RESP] PORT=1 OP=WRITE ID=0 ADDR=00002000 BEATS=4 BANK=0 ROW=256 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(200) @ 204985.00 ns: uvm_test_top.env.agent_1.monitor [MON_BRESP] PORT=1 OP=WRITE ID=0 ADDR=00002000 BEATS=4 BANK=0 ROW=256 RESP=0 LATENCY=187
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(359) @ 204985.00 ns: uvm_test_top.env.scoreboard [SCB_RESPONSE] PORT=1 ADDR=00002000 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(82) @ 204990.00 ns: uvm_test_top.env.agent_1.sequencer@@errors_1 [SEQ_RESPONSE] PORT=1 OP=WRITE ID=0 ADDR=00002000 BEATS=4 BANK=0 ROW=256 RESP=0 LATENCY=196
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 205005.00 ns: uvm_test_top.env.agent_1.driver [R_RESP] PORT=1 OP= READ ID=0 ADDR=00002000 BEATS=4 BANK=0 ROW=256 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 205005.00 ns: uvm_test_top.env.agent_1.monitor [MON_RRESP] PORT=1 OP= READ ID=0 ADDR=00002000 BEATS=4 BANK=0 ROW=256 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 205075.00 ns: uvm_test_top.env.agent_3.driver [R_RESP] PORT=3 OP= READ ID=0 ADDR=00006000 BEATS=4 BANK=0 ROW=768 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 205075.00 ns: uvm_test_top.env.agent_3.monitor [MON_RRESP] PORT=3 OP= READ ID=0 ADDR=00006000 BEATS=4 BANK=0 ROW=768 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(359) @ 205075.00 ns: uvm_test_top.env.scoreboard [SCB_RESPONSE] PORT=3 ADDR=00006000 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 205075.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=3 BEAT=0 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 205075.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=3 BEAT=1 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 205075.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=3 BEAT=2 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 205075.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=3 BEAT=3 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(82) @ 205080.00 ns: uvm_test_top.env.agent_3.sequencer@@errors_3 [SEQ_RESPONSE] PORT=3 OP= READ ID=0 ADDR=00006000 BEATS=4 BANK=0 ROW=768 RESP=0 LATENCY=269
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(338) @ 205085.00 ns: uvm_test_top.env.agent_0.driver [B_RESP] PORT=0 OP=WRITE ID=0 ADDR=00000000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(200) @ 205085.00 ns: uvm_test_top.env.agent_0.monitor [MON_BRESP] PORT=0 OP=WRITE ID=0 ADDR=00000000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=246
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(359) @ 205085.00 ns: uvm_test_top.env.scoreboard [SCB_RESPONSE] PORT=0 ADDR=00000000 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(82) @ 205090.00 ns: uvm_test_top.env.agent_0.sequencer@@errors_0 [SEQ_RESPONSE] PORT=0 OP=WRITE ID=0 ADDR=00000000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=250
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 205095.00 ns: uvm_test_top.env.agent_1.driver [R_RESP] PORT=1 OP= READ ID=0 ADDR=00002000 BEATS=4 BANK=0 ROW=256 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 205095.00 ns: uvm_test_top.env.agent_1.monitor [MON_RRESP] PORT=1 OP= READ ID=0 ADDR=00002000 BEATS=4 BANK=0 ROW=256 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(338) @ 205105.00 ns: uvm_test_top.env.agent_2.driver [B_RESP] PORT=2 OP=WRITE ID=0 ADDR=00004000 BEATS=4 BANK=0 ROW=512 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(200) @ 205105.00 ns: uvm_test_top.env.agent_2.monitor [MON_BRESP] PORT=2 OP=WRITE ID=0 ADDR=00004000 BEATS=4 BANK=0 ROW=512 RESP=0 LATENCY=203
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(359) @ 205105.00 ns: uvm_test_top.env.scoreboard [SCB_RESPONSE] PORT=2 ADDR=00004000 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 205105.00 ns: uvm_test_top.env.agent_0.monitor [MON_RRESP] PORT=0 OP= READ ID=0 ADDR=00000000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 205105.00 ns: uvm_test_top.env.agent_0.driver [R_RESP] PORT=0 OP= READ ID=0 ADDR=00000000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(82) @ 205110.00 ns: uvm_test_top.env.agent_2.sequencer@@errors_2 [SEQ_RESPONSE] PORT=2 OP=WRITE ID=0 ADDR=00004000 BEATS=4 BANK=0 ROW=512 RESP=0 LATENCY=212
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 205125.00 ns: uvm_test_top.env.agent_2.monitor [MON_RRESP] PORT=2 OP= READ ID=0 ADDR=00004000 BEATS=4 BANK=0 ROW=512 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 205125.00 ns: uvm_test_top.env.agent_2.driver [R_RESP] PORT=2 OP= READ ID=0 ADDR=00004000 BEATS=4 BANK=0 ROW=512 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 205185.00 ns: uvm_test_top.env.agent_1.driver [R_RESP] PORT=1 OP= READ ID=0 ADDR=00002000 BEATS=4 BANK=0 ROW=256 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 205185.00 ns: uvm_test_top.env.agent_1.monitor [MON_RRESP] PORT=1 OP= READ ID=0 ADDR=00002000 BEATS=4 BANK=0 ROW=256 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 205245.00 ns: uvm_test_top.env.agent_2.driver [R_RESP] PORT=2 OP= READ ID=0 ADDR=00004000 BEATS=4 BANK=0 ROW=512 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 205245.00 ns: uvm_test_top.env.agent_2.monitor [MON_RRESP] PORT=2 OP= READ ID=0 ADDR=00004000 BEATS=4 BANK=0 ROW=512 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 205245.00 ns: uvm_test_top.env.agent_0.driver [R_RESP] PORT=0 OP= READ ID=0 ADDR=00000000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 205245.00 ns: uvm_test_top.env.agent_0.monitor [MON_RRESP] PORT=0 OP= READ ID=0 ADDR=00000000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 205275.00 ns: uvm_test_top.env.agent_1.driver [R_RESP] PORT=1 OP= READ ID=0 ADDR=00002000 BEATS=4 BANK=0 ROW=256 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 205275.00 ns: uvm_test_top.env.agent_1.monitor [MON_RRESP] PORT=1 OP= READ ID=0 ADDR=00002000 BEATS=4 BANK=0 ROW=256 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(359) @ 205275.00 ns: uvm_test_top.env.scoreboard [SCB_RESPONSE] PORT=1 ADDR=00002000 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 205275.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=1 BEAT=0 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 205275.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=1 BEAT=1 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 205275.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=1 BEAT=2 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 205275.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=1 BEAT=3 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(82) @ 205280.00 ns: uvm_test_top.env.agent_1.sequencer@@errors_1 [SEQ_RESPONSE] PORT=1 OP= READ ID=0 ADDR=00002000 BEATS=4 BANK=0 ROW=256 RESP=0 LATENCY=289
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 205365.00 ns: uvm_test_top.env.agent_2.driver [R_RESP] PORT=2 OP= READ ID=0 ADDR=00004000 BEATS=4 BANK=0 ROW=512 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 205365.00 ns: uvm_test_top.env.agent_2.monitor [MON_RRESP] PORT=2 OP= READ ID=0 ADDR=00004000 BEATS=4 BANK=0 ROW=512 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 205385.00 ns: uvm_test_top.env.agent_0.driver [R_RESP] PORT=0 OP= READ ID=0 ADDR=00000000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 205385.00 ns: uvm_test_top.env.agent_0.monitor [MON_RRESP] PORT=0 OP= READ ID=0 ADDR=00000000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(338) @ 205425.00 ns: uvm_test_top.env.agent_3.driver [B_RESP] PORT=3 OP=WRITE ID=0 ADDR=00006000 BEATS=4 BANK=0 ROW=768 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(200) @ 205425.00 ns: uvm_test_top.env.agent_3.monitor [MON_BRESP] PORT=3 OP=WRITE ID=0 ADDR=00006000 BEATS=4 BANK=0 ROW=768 RESP=0 LATENCY=210
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(359) @ 205425.00 ns: uvm_test_top.env.scoreboard [SCB_RESPONSE] PORT=3 ADDR=00006000 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(82) @ 205430.00 ns: uvm_test_top.env.agent_3.sequencer@@errors_3 [SEQ_RESPONSE] PORT=3 OP=WRITE ID=0 ADDR=00006000 BEATS=4 BANK=0 ROW=768 RESP=0 LATENCY=219
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 205445.00 ns: uvm_test_top.env.agent_3.monitor [MON_RRESP] PORT=3 OP= READ ID=0 ADDR=00006000 BEATS=4 BANK=0 ROW=768 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 205445.00 ns: uvm_test_top.env.agent_3.driver [R_RESP] PORT=3 OP= READ ID=0 ADDR=00006000 BEATS=4 BANK=0 ROW=768 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 205485.00 ns: uvm_test_top.env.agent_2.driver [R_RESP] PORT=2 OP= READ ID=0 ADDR=00004000 BEATS=4 BANK=0 ROW=512 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 205485.00 ns: uvm_test_top.env.agent_2.monitor [MON_RRESP] PORT=2 OP= READ ID=0 ADDR=00004000 BEATS=4 BANK=0 ROW=512 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(359) @ 205485.00 ns: uvm_test_top.env.scoreboard [SCB_RESPONSE] PORT=2 ADDR=00004000 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 205485.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=2 BEAT=0 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 205485.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=2 BEAT=1 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 205485.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=2 BEAT=2 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 205485.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=2 BEAT=3 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(82) @ 205490.00 ns: uvm_test_top.env.agent_2.sequencer@@errors_2 [SEQ_RESPONSE] PORT=2 OP= READ ID=0 ADDR=00004000 BEATS=4 BANK=0 ROW=512 RESP=0 LATENCY=310
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(338) @ 205495.00 ns: uvm_test_top.env.agent_1.driver [B_RESP] PORT=1 OP=WRITE ID=0 ADDR=00002000 BEATS=4 BANK=0 ROW=256 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(200) @ 205495.00 ns: uvm_test_top.env.agent_1.monitor [MON_BRESP] PORT=1 OP=WRITE ID=0 ADDR=00002000 BEATS=4 BANK=0 ROW=256 RESP=0 LATENCY=215
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(359) @ 205495.00 ns: uvm_test_top.env.scoreboard [SCB_RESPONSE] PORT=1 ADDR=00002000 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(82) @ 205500.00 ns: uvm_test_top.env.agent_1.sequencer@@errors_1 [SEQ_RESPONSE] PORT=1 OP=WRITE ID=0 ADDR=00002000 BEATS=4 BANK=0 ROW=256 RESP=0 LATENCY=218
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 205515.00 ns: uvm_test_top.env.agent_1.driver [R_RESP] PORT=1 OP= READ ID=0 ADDR=00002000 BEATS=4 BANK=0 ROW=256 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 205515.00 ns: uvm_test_top.env.agent_1.monitor [MON_RRESP] PORT=1 OP= READ ID=0 ADDR=00002000 BEATS=4 BANK=0 ROW=256 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 205525.00 ns: uvm_test_top.env.agent_0.driver [R_RESP] PORT=0 OP= READ ID=0 ADDR=00000000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 205525.00 ns: uvm_test_top.env.agent_0.monitor [MON_RRESP] PORT=0 OP= READ ID=0 ADDR=00000000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(359) @ 205525.00 ns: uvm_test_top.env.scoreboard [SCB_RESPONSE] PORT=0 ADDR=00000000 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 205525.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=0 BEAT=0 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 205525.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=0 BEAT=1 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 205525.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=0 BEAT=2 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 205525.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=0 BEAT=3 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(82) @ 205530.00 ns: uvm_test_top.env.agent_0.sequencer@@errors_0 [SEQ_RESPONSE] PORT=0 OP= READ ID=0 ADDR=00000000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=314
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 205585.00 ns: uvm_test_top.env.agent_3.driver [R_RESP] PORT=3 OP= READ ID=0 ADDR=00006000 BEATS=4 BANK=0 ROW=768 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 205585.00 ns: uvm_test_top.env.agent_3.monitor [MON_RRESP] PORT=3 OP= READ ID=0 ADDR=00006000 BEATS=4 BANK=0 ROW=768 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 205675.00 ns: uvm_test_top.env.agent_1.driver [R_RESP] PORT=1 OP= READ ID=0 ADDR=00002000 BEATS=4 BANK=0 ROW=256 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 205675.00 ns: uvm_test_top.env.agent_1.monitor [MON_RRESP] PORT=1 OP= READ ID=0 ADDR=00002000 BEATS=4 BANK=0 ROW=256 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 205725.00 ns: uvm_test_top.env.agent_3.driver [R_RESP] PORT=3 OP= READ ID=0 ADDR=00006000 BEATS=4 BANK=0 ROW=768 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 205725.00 ns: uvm_test_top.env.agent_3.monitor [MON_RRESP] PORT=3 OP= READ ID=0 ADDR=00006000 BEATS=4 BANK=0 ROW=768 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(338) @ 205725.00 ns: uvm_test_top.env.agent_2.driver [B_RESP] PORT=2 OP=WRITE ID=0 ADDR=00004000 BEATS=4 BANK=0 ROW=512 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(200) @ 205725.00 ns: uvm_test_top.env.agent_2.monitor [MON_BRESP] PORT=2 OP=WRITE ID=0 ADDR=00004000 BEATS=4 BANK=0 ROW=512 RESP=0 LATENCY=237
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(359) @ 205725.00 ns: uvm_test_top.env.scoreboard [SCB_RESPONSE] PORT=2 ADDR=00004000 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(82) @ 205730.00 ns: uvm_test_top.env.agent_2.sequencer@@errors_2 [SEQ_RESPONSE] PORT=2 OP=WRITE ID=0 ADDR=00004000 BEATS=4 BANK=0 ROW=512 RESP=0 LATENCY=240
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 205745.00 ns: uvm_test_top.env.agent_2.driver [R_RESP] PORT=2 OP= READ ID=0 ADDR=00004000 BEATS=4 BANK=0 ROW=512 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 205745.00 ns: uvm_test_top.env.agent_2.monitor [MON_RRESP] PORT=2 OP= READ ID=0 ADDR=00004000 BEATS=4 BANK=0 ROW=512 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 205825.00 ns: uvm_test_top.env.agent_2.driver [R_RESP] PORT=2 OP= READ ID=0 ADDR=00004000 BEATS=4 BANK=0 ROW=512 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 205825.00 ns: uvm_test_top.env.agent_2.monitor [MON_RRESP] PORT=2 OP= READ ID=0 ADDR=00004000 BEATS=4 BANK=0 ROW=512 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 205835.00 ns: uvm_test_top.env.agent_1.driver [R_RESP] PORT=1 OP= READ ID=0 ADDR=00002000 BEATS=4 BANK=0 ROW=256 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 205835.00 ns: uvm_test_top.env.agent_1.monitor [MON_RRESP] PORT=1 OP= READ ID=0 ADDR=00002000 BEATS=4 BANK=0 ROW=256 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 205865.00 ns: uvm_test_top.env.agent_3.driver [R_RESP] PORT=3 OP= READ ID=0 ADDR=00006000 BEATS=4 BANK=0 ROW=768 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 205865.00 ns: uvm_test_top.env.agent_3.monitor [MON_RRESP] PORT=3 OP= READ ID=0 ADDR=00006000 BEATS=4 BANK=0 ROW=768 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(359) @ 205865.00 ns: uvm_test_top.env.scoreboard [SCB_RESPONSE] PORT=3 ADDR=00006000 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 205865.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=3 BEAT=0 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 205865.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=3 BEAT=1 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 205865.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=3 BEAT=2 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 205865.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=3 BEAT=3 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(82) @ 205870.00 ns: uvm_test_top.env.agent_3.sequencer@@errors_3 [SEQ_RESPONSE] PORT=3 OP= READ ID=0 ADDR=00006000 BEATS=4 BANK=0 ROW=768 RESP=0 LATENCY=348
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 205905.00 ns: uvm_test_top.env.agent_2.driver [R_RESP] PORT=2 OP= READ ID=0 ADDR=00004000 BEATS=4 BANK=0 ROW=512 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 205905.00 ns: uvm_test_top.env.agent_2.monitor [MON_RRESP] PORT=2 OP= READ ID=0 ADDR=00004000 BEATS=4 BANK=0 ROW=512 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(338) @ 205905.00 ns: uvm_test_top.env.agent_0.driver [B_RESP] PORT=0 OP=WRITE ID=0 ADDR=00000000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(200) @ 205905.00 ns: uvm_test_top.env.agent_0.monitor [MON_BRESP] PORT=0 OP=WRITE ID=0 ADDR=00000000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=297
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(359) @ 205905.00 ns: uvm_test_top.env.scoreboard [SCB_RESPONSE] PORT=0 ADDR=00000000 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(82) @ 205910.00 ns: uvm_test_top.env.agent_0.sequencer@@errors_0 [SEQ_RESPONSE] PORT=0 OP=WRITE ID=0 ADDR=00000000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=301
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 205925.00 ns: uvm_test_top.env.agent_0.monitor [MON_RRESP] PORT=0 OP= READ ID=0 ADDR=00000000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 205925.00 ns: uvm_test_top.env.agent_0.driver [R_RESP] PORT=0 OP= READ ID=0 ADDR=00000000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 205985.00 ns: uvm_test_top.env.agent_2.driver [R_RESP] PORT=2 OP= READ ID=0 ADDR=00004000 BEATS=4 BANK=0 ROW=512 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 205985.00 ns: uvm_test_top.env.agent_2.monitor [MON_RRESP] PORT=2 OP= READ ID=0 ADDR=00004000 BEATS=4 BANK=0 ROW=512 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(359) @ 205985.00 ns: uvm_test_top.env.scoreboard [SCB_RESPONSE] PORT=2 ADDR=00004000 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 205985.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=2 BEAT=0 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 205985.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=2 BEAT=1 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 205985.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=2 BEAT=2 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 205985.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=2 BEAT=3 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(82) @ 205990.00 ns: uvm_test_top.env.agent_2.sequencer@@errors_2 [SEQ_RESPONSE] PORT=2 OP= READ ID=0 ADDR=00004000 BEATS=4 BANK=0 ROW=512 RESP=0 LATENCY=360
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 205995.00 ns: uvm_test_top.env.agent_1.driver [R_RESP] PORT=1 OP= READ ID=0 ADDR=00002000 BEATS=4 BANK=0 ROW=256 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 205995.00 ns: uvm_test_top.env.agent_1.monitor [MON_RRESP] PORT=1 OP= READ ID=0 ADDR=00002000 BEATS=4 BANK=0 ROW=256 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(359) @ 205995.00 ns: uvm_test_top.env.scoreboard [SCB_RESPONSE] PORT=1 ADDR=00002000 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 205995.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=1 BEAT=0 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 205995.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=1 BEAT=1 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 205995.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=1 BEAT=2 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 205995.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=1 BEAT=3 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 205995.00 ns: uvm_test_top.env.agent_0.driver [R_RESP] PORT=0 OP= READ ID=0 ADDR=00000000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 205995.00 ns: uvm_test_top.env.agent_0.monitor [MON_RRESP] PORT=0 OP= READ ID=0 ADDR=00000000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(82) @ 206000.00 ns: uvm_test_top.env.agent_1.sequencer@@errors_1 [SEQ_RESPONSE] PORT=1 OP= READ ID=0 ADDR=00002000 BEATS=4 BANK=0 ROW=256 RESP=0 LATENCY=361
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 206065.00 ns: uvm_test_top.env.agent_0.driver [R_RESP] PORT=0 OP= READ ID=0 ADDR=00000000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 206065.00 ns: uvm_test_top.env.agent_0.monitor [MON_RRESP] PORT=0 OP= READ ID=0 ADDR=00000000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 206135.00 ns: uvm_test_top.env.agent_0.driver [R_RESP] PORT=0 OP= READ ID=0 ADDR=00000000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 206135.00 ns: uvm_test_top.env.agent_0.monitor [MON_RRESP] PORT=0 OP= READ ID=0 ADDR=00000000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(359) @ 206135.00 ns: uvm_test_top.env.scoreboard [SCB_RESPONSE] PORT=0 ADDR=00000000 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 206135.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=0 BEAT=0 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 206135.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=0 BEAT=1 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 206135.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=0 BEAT=2 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 206135.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=0 BEAT=3 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(82) @ 206140.00 ns: uvm_test_top.env.agent_0.sequencer@@errors_0 [SEQ_RESPONSE] PORT=0 OP= READ ID=0 ADDR=00000000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=375
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(338) @ 206235.00 ns: uvm_test_top.env.agent_3.driver [B_RESP] PORT=3 OP=WRITE ID=0 ADDR=00006000 BEATS=4 BANK=0 ROW=768 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(200) @ 206235.00 ns: uvm_test_top.env.agent_3.monitor [MON_BRESP] PORT=3 OP=WRITE ID=0 ADDR=00006000 BEATS=4 BANK=0 ROW=768 RESP=0 LATENCY=256
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(359) @ 206235.00 ns: uvm_test_top.env.scoreboard [SCB_RESPONSE] PORT=3 ADDR=00006000 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(82) @ 206240.00 ns: uvm_test_top.env.agent_3.sequencer@@errors_3 [SEQ_RESPONSE] PORT=3 OP=WRITE ID=0 ADDR=00006000 BEATS=4 BANK=0 ROW=768 RESP=0 LATENCY=262
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 206255.00 ns: uvm_test_top.env.agent_3.driver [R_RESP] PORT=3 OP= READ ID=0 ADDR=00006000 BEATS=4 BANK=0 ROW=768 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 206255.00 ns: uvm_test_top.env.agent_3.monitor [MON_RRESP] PORT=3 OP= READ ID=0 ADDR=00006000 BEATS=4 BANK=0 ROW=768 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(338) @ 206265.00 ns: uvm_test_top.env.agent_0.driver [B_RESP] PORT=0 OP=WRITE ID=0 ADDR=00000000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(200) @ 206265.00 ns: uvm_test_top.env.agent_0.monitor [MON_BRESP] PORT=0 OP=WRITE ID=0 ADDR=00000000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=292
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(359) @ 206265.00 ns: uvm_test_top.env.scoreboard [SCB_RESPONSE] PORT=0 ADDR=00000000 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(82) @ 206270.00 ns: uvm_test_top.env.agent_0.sequencer@@errors_0 [SEQ_RESPONSE] PORT=0 OP=WRITE ID=0 ADDR=00000000 BEATS=4 BANK=0 ROW=0 RESP=0 LATENCY=302
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 206325.00 ns: uvm_test_top.env.agent_3.driver [R_RESP] PORT=3 OP= READ ID=0 ADDR=00006000 BEATS=4 BANK=0 ROW=768 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 206325.00 ns: uvm_test_top.env.agent_3.monitor [MON_RRESP] PORT=3 OP= READ ID=0 ADDR=00006000 BEATS=4 BANK=0 ROW=768 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 206395.00 ns: uvm_test_top.env.agent_3.driver [R_RESP] PORT=3 OP= READ ID=0 ADDR=00006000 BEATS=4 BANK=0 ROW=768 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 206395.00 ns: uvm_test_top.env.agent_3.monitor [MON_RRESP] PORT=3 OP= READ ID=0 ADDR=00006000 BEATS=4 BANK=0 ROW=768 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_driver.svh(458) @ 206465.00 ns: uvm_test_top.env.agent_3.driver [R_RESP] PORT=3 OP= READ ID=0 ADDR=00006000 BEATS=4 BANK=0 ROW=768 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/agents/axi_monitor.svh(285) @ 206465.00 ns: uvm_test_top.env.agent_3.monitor [MON_RRESP] PORT=3 OP= READ ID=0 ADDR=00006000 BEATS=4 BANK=0 ROW=768 RESP=0 LATENCY=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(359) @ 206465.00 ns: uvm_test_top.env.scoreboard [SCB_RESPONSE] PORT=3 ADDR=00006000 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 206465.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=3 BEAT=0 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 206465.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=3 BEAT=1 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 206465.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=3 BEAT=2 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(281) @ 206465.00 ns: uvm_test_top.env.scoreboard [SCB_RRESP] PORT=3 BEAT=3 EXPECTED=10 ACTUAL=0
+UVM_ERROR ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(82) @ 206470.00 ns: uvm_test_top.env.agent_3.sequencer@@errors_3 [SEQ_RESPONSE] PORT=3 OP= READ ID=0 ADDR=00006000 BEATS=4 BANK=0 ROW=768 RESP=0 LATENCY=408
+UVM_INFO ../../../../../verification/axi/uvm/sequences/axi_error_seq.svh(114) @ 309690.00 ns: uvm_test_top.env.agent_2.sequencer@@errors_2 [ERROR_SEQUENCE_DONE] PORT=2 INVALID_BURSTS=12 INTEGRITY_READBACK=128
+UVM_INFO ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(158) @ 309690.00 ns: uvm_test_top.env.agent_2.sequencer@@errors_2 [SEQUENCE_REPORT] PORT=2 SENT=140 RECEIVED=140
+UVM_INFO ../../../../../verification/axi/uvm/sequences/axi_error_seq.svh(114) @ 309700.00 ns: uvm_test_top.env.agent_1.sequencer@@errors_1 [ERROR_SEQUENCE_DONE] PORT=1 INVALID_BURSTS=12 INTEGRITY_READBACK=128
+UVM_INFO ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(158) @ 309700.00 ns: uvm_test_top.env.agent_1.sequencer@@errors_1 [SEQUENCE_REPORT] PORT=1 SENT=140 RECEIVED=140
+UVM_INFO ../../../../../verification/axi/uvm/sequences/axi_error_seq.svh(114) @ 309970.00 ns: uvm_test_top.env.agent_0.sequencer@@errors_0 [ERROR_SEQUENCE_DONE] PORT=0 INVALID_BURSTS=12 INTEGRITY_READBACK=128
+UVM_INFO ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(158) @ 309970.00 ns: uvm_test_top.env.agent_0.sequencer@@errors_0 [SEQUENCE_REPORT] PORT=0 SENT=140 RECEIVED=140
+UVM_INFO ../../../../../verification/axi/uvm/sequences/axi_error_seq.svh(114) @ 310170.00 ns: uvm_test_top.env.agent_3.sequencer@@errors_3 [ERROR_SEQUENCE_DONE] PORT=3 INVALID_BURSTS=12 INTEGRITY_READBACK=128
+UVM_INFO ../../../../../verification/axi/uvm/sequences/axi_base_seq.svh(158) @ 310170.00 ns: uvm_test_top.env.agent_3.sequencer@@errors_3 [SEQUENCE_REPORT] PORT=3 SENT=140 RECEIVED=140
+UVM_INFO ../../../../../verification/axi/uvm/sequences/axi_virtual_seq.svh(182) @ 310170.00 ns: uvm_test_top.env.virtual_seqr@@master_virtual_sequence [VSEQ] ALL ENABLED PHASES COMPLETED
+UVM_INFO C:Xilÿÿÿ‚5.1Vivadodata/system_verilog/uvm_1.2/xlnx_uvm_package.sv(19968) @ 310365.00 ns: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(419) @ 310365.00 ns: uvm_test_top.env.scoreboard [SCB_FAILED] Reference model checks failed
+UVM_INFO ../../../../../verification/axi/uvm/agents/axi_driver.svh(539) @ 310365.00 ns: uvm_test_top.env.agent_0.driver [DRIVER_REPORT] PORT=0 ISSUED=588 COMPLETED=588 PEAK_OUTSTANDING=9
+UVM_INFO ../../../../../verification/axi/uvm/agents/axi_monitor.svh(475) @ 310365.00 ns: uvm_test_top.env.agent_0.monitor [MONITOR_REPORT] PORT=0 AW=166 W=2266 B=166 AR=422 R=3290
+UVM_INFO ../../../../../verification/axi/uvm/agents/axi_monitor.svh(488) @ 310365.00 ns: uvm_test_top.env.agent_0.monitor [MONITOR_COMPLETION] PORT=0 WRITES=166 READS=422 PEAK_PENDING=9 SIMULTANEOUS_AW_AR=16
+UVM_INFO ../../../../../verification/axi/uvm/agents/axi_monitor.svh(502) @ 310365.00 ns: uvm_test_top.env.agent_0.monitor [MONITOR_BACKPRESSURE] PORT=0 AW_STALLS=9834 W_STALLS=7786 B_STALLS=252 AR_STALLS=14840 R_STALLS=1341
+UVM_INFO ../../../../../verification/axi/uvm/agents/axi_monitor.svh(513) @ 310365.00 ns: uvm_test_top.env.agent_0.monitor [MONITOR_RESET] PORT=0 RESETS=1 FLUSHED=0
+UVM_INFO ../../../../../verification/axi/uvm/agents/axi_agent.svh(112) @ 310365.00 ns: uvm_test_top.env.agent_0 [AGENT_REPORT] PORT=0 MODE= ACTIVE
+UVM_INFO ../../../../../verification/axi/uvm/agents/axi_driver.svh(539) @ 310365.00 ns: uvm_test_top.env.agent_1.driver [DRIVER_REPORT] PORT=1 ISSUED=588 COMPLETED=588 PEAK_OUTSTANDING=9
+UVM_INFO ../../../../../verification/axi/uvm/agents/axi_monitor.svh(475) @ 310365.00 ns: uvm_test_top.env.agent_1.monitor [MONITOR_REPORT] PORT=1 AW=166 W=2301 B=166 AR=422 R=3325
+UVM_INFO ../../../../../verification/axi/uvm/agents/axi_monitor.svh(488) @ 310365.00 ns: uvm_test_top.env.agent_1.monitor [MONITOR_COMPLETION] PORT=1 WRITES=166 READS=422 PEAK_PENDING=9 SIMULTANEOUS_AW_AR=16
+UVM_INFO ../../../../../verification/axi/uvm/agents/axi_monitor.svh(502) @ 310365.00 ns: uvm_test_top.env.agent_1.monitor [MONITOR_BACKPRESSURE] PORT=1 AW_STALLS=9835 W_STALLS=7753 B_STALLS=258 AR_STALLS=14901 R_STALLS=1449
+UVM_INFO ../../../../../verification/axi/uvm/agents/axi_monitor.svh(513) @ 310365.00 ns: uvm_test_top.env.agent_1.monitor [MONITOR_RESET] PORT=1 RESETS=1 FLUSHED=0
+UVM_INFO ../../../../../verification/axi/uvm/agents/axi_agent.svh(112) @ 310365.00 ns: uvm_test_top.env.agent_1 [AGENT_REPORT] PORT=1 MODE= ACTIVE
+UVM_INFO ../../../../../verification/axi/uvm/agents/axi_driver.svh(539) @ 310365.00 ns: uvm_test_top.env.agent_2.driver [DRIVER_REPORT] PORT=2 ISSUED=588 COMPLETED=588 PEAK_OUTSTANDING=9
+UVM_INFO ../../../../../verification/axi/uvm/agents/axi_monitor.svh(475) @ 310365.00 ns: uvm_test_top.env.agent_2.monitor [MONITOR_REPORT] PORT=2 AW=166 W=2279 B=166 AR=422 R=3303
+UVM_INFO ../../../../../verification/axi/uvm/agents/axi_monitor.svh(488) @ 310365.00 ns: uvm_test_top.env.agent_2.monitor [MONITOR_COMPLETION] PORT=2 WRITES=166 READS=422 PEAK_PENDING=9 SIMULTANEOUS_AW_AR=16
+UVM_INFO ../../../../../verification/axi/uvm/agents/axi_monitor.svh(502) @ 310365.00 ns: uvm_test_top.env.agent_2.monitor [MONITOR_BACKPRESSURE] PORT=2 AW_STALLS=9836 W_STALLS=7710 B_STALLS=285 AR_STALLS=14890 R_STALLS=1335
+UVM_INFO ../../../../../verification/axi/uvm/agents/axi_monitor.svh(513) @ 310365.00 ns: uvm_test_top.env.agent_2.monitor [MONITOR_RESET] PORT=2 RESETS=1 FLUSHED=0
+UVM_INFO ../../../../../verification/axi/uvm/agents/axi_agent.svh(112) @ 310365.00 ns: uvm_test_top.env.agent_2 [AGENT_REPORT] PORT=2 MODE= ACTIVE
+UVM_INFO ../../../../../verification/axi/uvm/agents/axi_driver.svh(539) @ 310365.00 ns: uvm_test_top.env.agent_3.driver [DRIVER_REPORT] PORT=3 ISSUED=588 COMPLETED=588 PEAK_OUTSTANDING=9
+UVM_INFO ../../../../../verification/axi/uvm/agents/axi_monitor.svh(475) @ 310365.00 ns: uvm_test_top.env.agent_3.monitor [MONITOR_REPORT] PORT=3 AW=166 W=2271 B=166 AR=422 R=3295
+UVM_INFO ../../../../../verification/axi/uvm/agents/axi_monitor.svh(488) @ 310365.00 ns: uvm_test_top.env.agent_3.monitor [MONITOR_COMPLETION] PORT=3 WRITES=166 READS=422 PEAK_PENDING=9 SIMULTANEOUS_AW_AR=16
+UVM_INFO ../../../../../verification/axi/uvm/agents/axi_monitor.svh(502) @ 310365.00 ns: uvm_test_top.env.agent_3.monitor [MONITOR_BACKPRESSURE] PORT=3 AW_STALLS=9837 W_STALLS=7800 B_STALLS=294 AR_STALLS=14932 R_STALLS=1467
+UVM_INFO ../../../../../verification/axi/uvm/agents/axi_monitor.svh(513) @ 310365.00 ns: uvm_test_top.env.agent_3.monitor [MONITOR_RESET] PORT=3 RESETS=1 FLUSHED=0
+UVM_INFO ../../../../../verification/axi/uvm/agents/axi_agent.svh(112) @ 310365.00 ns: uvm_test_top.env.agent_3 [AGENT_REPORT] PORT=3 MODE= ACTIVE
+UVM_INFO ../../../../../verification/axi/uvm/env/axi_coverage.svh(429) @ 310365.00 ns: uvm_test_top.env.coverage_collector [COV_TRANSACTION] TRANSACTION_COVERAGE=85.19%
+UVM_INFO ../../../../../verification/axi/uvm/env/axi_coverage.svh(438) @ 310365.00 ns: uvm_test_top.env.coverage_collector [COV_MEMORY] MEMORY_COVERAGE=100.00%
+UVM_INFO ../../../../../verification/axi/uvm/env/axi_coverage.svh(447) @ 310365.00 ns: uvm_test_top.env.coverage_collector [COV_STROBE] STROBE_COVERAGE=97.66%
+UVM_INFO ../../../../../verification/axi/uvm/env/axi_coverage.svh(456) @ 310365.00 ns: uvm_test_top.env.coverage_collector [COV_LATENCY] LATENCY_COVERAGE=73.33%
+UVM_INFO ../../../../../verification/axi/uvm/env/axi_coverage.svh(465) @ 310365.00 ns: uvm_test_top.env.coverage_collector [COV_CROSS] PORT_OP_BANK_BINS=64/64
+UVM_INFO ../../../../../verification/axi/uvm/env/axi_coverage.svh(476) @ 310365.00 ns: uvm_test_top.env.coverage_collector [COV_MASKS] STROBE_BINS=16/16 LENGTH_BINS=16/16 ID_BINS=16/16
+UVM_INFO ../../../../../verification/axi/uvm/env/axi_coverage.svh(486) @ 310365.00 ns: uvm_test_top.env.coverage_collector [COV_SAMPLES] TRANSACTIONS=2352 MEMORY_BEATS=22138
+UVM_INFO ../../../../../verification/axi/uvm/env/axi_coverage.svh(495) @ 310365.00 ns: uvm_test_top.env.coverage_collector [COV_FINAL] FUNCTIONAL_COVERAGE=94.28%
+UVM_INFO ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(438) @ 310365.00 ns: uvm_test_top.env.scoreboard [SCB_TOTAL] TOTAL_TRANSACTIONS=2352
+UVM_INFO ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(449) @ 310365.00 ns: uvm_test_top.env.scoreboard [SCB_TRAFFIC] LEGAL_WRITES=640 LEGAL_READS=1664 ERROR_TRANSACTIONS=48
+UVM_INFO ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(461) @ 310365.00 ns: uvm_test_top.env.scoreboard [SCB_BEATS] WRITE_BEATS=9021 READ_BEATS=13117 CHECKED_BYTES=52468 UPDATED_BYTES=35459
+UVM_INFO ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(472) @ 310365.00 ns: uvm_test_top.env.scoreboard [SCB_STROBES] ZERO=17 PARTIAL=273 FULL=8731
+UVM_INFO ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(484) @ 310365.00 ns: uvm_test_top.env.scoreboard [SCB_ERRORS] DATA=0 RESPONSE=144 ID=0 UNINITIALIZED=0
+UVM_INFO ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(496) @ 310365.00 ns: uvm_test_top.env.scoreboard [SCB_PORT] PORT=0 TRANSACTIONS=588
+UVM_INFO ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(496) @ 310365.00 ns: uvm_test_top.env.scoreboard [SCB_PORT] PORT=1 TRANSACTIONS=588
+UVM_INFO ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(496) @ 310365.00 ns: uvm_test_top.env.scoreboard [SCB_PORT] PORT=2 TRANSACTIONS=588
+UVM_INFO ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(496) @ 310365.00 ns: uvm_test_top.env.scoreboard [SCB_PORT] PORT=3 TRANSACTIONS=588
+UVM_ERROR ../../../../../verification/axi/uvm/env/axi_scoreboard.svh(516) @ 310365.00 ns: uvm_test_top.env.scoreboard [SCB_RESULT] SCOREBOARD_FAIL
+UVM_INFO C:Xilÿÿÿ‚5.1Vivadodata/system_verilog/uvm_1.2/xlnx_uvm_package.sv(13673) @ 310365.00 ns: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :   84
+UVM_WARNING :    0
+UVM_ERROR :  434
+UVM_FATAL :    0
+** Report counts by id
+[AGENT_REPORT]     4
+[B_RESP]    24
+[COV_CROSS]     1
+[COV_FINAL]     1
+[COV_LATENCY]     1
+[COV_MASKS]     1
+[COV_MEMORY]     1
+[COV_SAMPLES]     1
+[COV_STROBE]     1
+[COV_TRANSACTION]     1
+[DRIVER_REPORT]     4
+[ERROR_SEQUENCE_DONE]     4
+[INIT_PASS]     4
+[MONITOR_BACKPRESSURE]     4
+[MONITOR_COMPLETION]     4
+[MONITOR_REPORT]     4
+[MONITOR_RESET]     4
+[MON_BRESP]    24
+[MON_RRESP]    96
+[NO_DPI_TSTNAME]     1
+[RANDOM_SEQUENCE_DONE]     4
+[RNTST]     1
+[R_RESP]    96
+[SCB_BEATS]     1
+[SCB_ERRORS]     1
+[SCB_FAILED]     1
+[SCB_PORT]     4
+[SCB_RESPONSE]    48
+[SCB_RESULT]     1
+[SCB_RRESP]    96
+[SCB_STROBES]     1
+[SCB_TOTAL]     1
+[SCB_TRAFFIC]     1
+[SEQUENCE_REPORT]    16
+[SEQ_RESPONSE]    48
+[STRESS_SEQUENCE_DONE]     4
+[TEST_DONE]     1
+[UVM/COMP/NAMECHECK]     1
+[UVM/RELNOTES]     1
+[UVMTOP]     1
+[VSEQ]     5
+
+----------------------------------------
+SVA_REPORT PORT=0
+SVA_SCENARIOS PORT=0 AW=9834 W=7786 B=252 AR=14840 R=1341 SIMULTANEOUS=16
+SVA_HANDSHAKES PORT=0 AW=166 W=2266 B=166 AR=422 R=3290
+SVA_RESULT PORT=0 ASSERTIONS=10 FAILURES=0
+----------------------------------------
+----------------------------------------
+SVA_REPORT PORT=1
+SVA_SCENARIOS PORT=1 AW=9835 W=7753 B=258 AR=14901 R=1449 SIMULTANEOUS=16
+SVA_HANDSHAKES PORT=1 AW=166 W=2301 B=166 AR=422 R=3325
+SVA_RESULT PORT=1 ASSERTIONS=10 FAILURES=0
+----------------------------------------
+----------------------------------------
+SVA_REPORT PORT=2
+SVA_SCENARIOS PORT=2 AW=9836 W=7710 B=285 AR=14890 R=1335 SIMULTANEOUS=16
+SVA_HANDSHAKES PORT=2 AW=166 W=2279 B=166 AR=422 R=3303
+SVA_RESULT PORT=2 ASSERTIONS=10 FAILURES=0
+----------------------------------------
+----------------------------------------
+SVA_REPORT PORT=3
+SVA_SCENARIOS PORT=3 AW=9837 W=7800 B=294 AR=14932 R=1467 SIMULTANEOUS=16
+SVA_HANDSHAKES PORT=3 AW=166 W=2271 B=166 AR=422 R=3295
+SVA_RESULT PORT=3 ASSERTIONS=10 FAILURES=0
+----------------------------------------
+$finish called at time : 310365 ns : File "C:\Xilinx\2025.1\Vivado\data/system_verilog/uvm_1.2/xlnx_uvm_package.sv" Line 18699
+exit
+INFO: [Common 17-206] Exiting xsim at Wed Dec  2 04:02:12 2026...

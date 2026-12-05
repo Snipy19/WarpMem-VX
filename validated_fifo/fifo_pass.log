@@ -1,0 +1,15 @@
+Time resolution is 1 ps
+--------------------------------
+AXI_FIFO_PASS
+CYCLES_CHECKED=20123
+WRITES_CHECKED=7802
+READS_CHECKED=7758
+OVERFLOW_ATTEMPTS=1108
+UNDERFLOW_ATTEMPTS=1119
+SIMULTANEOUS_OPS=3653
+FULL_REPLACE_OPS=818
+RESET_CHECKS=23
+COVERAGE_BINS=20/20
+FUNCTIONAL_COVERAGE=100.00%
+--------------------------------
+$finish called at time : 201926 ns : File "C:/UVM/GPU_Memory_Vivado/tb/axi/tb_axi_fifo.sv" Line 327

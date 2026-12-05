@@ -1,0 +1,11 @@
+Time resolution is 1 ps
+PORT_PASS port=0 checked=2558
+PORT_PASS port=3 checked=2559
+PORT_PASS port=1 checked=2585
+PORT_PASS port=2 checked=2630
+--------------------------------
+AXI_V3_PASS
+PORTS PASSED = 4/4
+TOTAL CHECKED = 10332
+--------------------------------
+$finish called at time : 285560 ns : File "C:/UVM/GPU_Memory_Vivado/tb/axi/tb_axi_native.sv" Line 343

@@ -1,0 +1,14 @@
+Time resolution is 1 ps
+PORT_PASS port=2 checked=320 AW_MAX=5 AR_MAX=5 AW_STALLS=1222 AR_STALLS=1686
+PORT_PASS port=0 checked=320 AW_MAX=5 AR_MAX=5 AW_STALLS=1219 AR_STALLS=1761
+PORT_PASS port=3 checked=320 AW_MAX=5 AR_MAX=5 AW_STALLS=1223 AR_STALLS=1763
+PORT_PASS port=1 checked=320 AW_MAX=5 AR_MAX=5 AW_STALLS=1220 AR_STALLS=1788
+--------------------------------
+AXI_OUTSTANDING_PASS
+PORTS_PASSED=4/4
+WRITE_BURSTS=256
+READ_BURSTS=256
+TOTAL_CHECKED=1280
+MAX_TOTAL_PENDING=20
+--------------------------------
+$finish called at time : 35370 ns : File "C:/UVM/GPU_Memory_Vivado/tb/axi/tb_axi_outstanding.sv" Line 495
