@@ -1,1 +1,1 @@
-HDL execution pending on user machine. No measured RTL results.
+Archived V1-V9 simulation and implementation evidence. See README.md for validated results and scope.

@@ -1,477 +1,360 @@
 
-# WarpMem-VX
 
-### GPU-Inspired Multi-Master AXI4 Memory Architecture & Verification
+\# WarpMem-VX
 
-![SystemVerilog](https://img.shields.io/badge/HDL-SystemVerilog-blue)
-![UVM](https://img.shields.io/badge/Verification-UVM-green)
-![AXI4](https://img.shields.io/badge/Protocol-AXI4-orange)
-![Regression](https://img.shields.io/badge/Regression-25%2F25_Passed-brightgreen)
-![Coverage](https://img.shields.io/badge/Peak_Functional_Coverage-100%25-brightgreen)
-![FPGA](https://img.shields.io/badge/FPGA-Artix--7-red)
-![Python](https://img.shields.io/badge/Automation-Python-blue)
 
-## Overview
 
-WarpMem-VX is a GPU-inspired multi-master banked memory
-subsystem designed to explore parallel memory access,
-hardware arbitration, AXI4 transactions and advanced
-functional verification methodologies.
+\*\*GPU-Inspired AXI4 Memory Controller | RTL Design \& UVM Verification\*\*
 
-The project combines synthesizable SystemVerilog RTL with
-a reusable UVM verification environment, assertion-based
-verification, constrained-random stimulus, functional
-coverage, automated regression and RTL mutation testing.
 
-The architecture was developed incrementally, progressing
-from a native banked memory controller to an AXI4-based
-subsystem with multiple outstanding transactions.
 
-## Key Results
+!\[SystemVerilog](https://img.shields.io/badge/HDL-SystemVerilog-blue)
+
+!\[UVM](https://img.shields.io/badge/Verification-UVM-green)
+
+!\[AXI4](https://img.shields.io/badge/Protocol-AXI4-orange)
+
+!\[Regression](https://img.shields.io/badge/Regression-25%2F25\_Passed-brightgreen)
+
+
+
+WarpMem-VX is a GPU-inspired, multi-master banked memory subsystem combining synthesizable SystemVerilog RTL with a reusable UVM verification environment.
+
+
+
+The project explores parallel memory access, arbitration, AXI burst transactions, outstanding requests and coverage-driven pre-silicon verification.
+
+
+
+\## Key Engineering Results
+
+
 
 | Metric | Recorded Result |
+
 |---|---:|
-| Master ports | 4 |
-| Memory banks | 8 |
-| Memory capacity | 32 KiB |
-| Data width | 32 bits |
-| Peak outstanding transactions per port | 9 |
+
+| Memory architecture | 4 masters, 8 banks, 32 KiB |
+
+| Outstanding transactions | 36 across four ports |
+
 | Native memory-core timing closure | 180 MHz |
-| Worst Negative Slack | +0.039 ns |
-| UVM regression runs | 25/25 passed |
+
+| Post-route WNS | +0.039 ns |
+
 | Verified transactions | 278,960 |
-| Scoreboard-checked bytes | 3,607,812 |
+
+| Multi-seed regression | 25/25 passed |
+
 | Peak functional coverage | 100% |
-| Mean per-run functional coverage | 87.68% |
-| Assertion instance-runs | 1,000 |
-| Assertion failures | 0 |
-| Final mutation classification | 9/9 detected |
-| X-state verification checks | 65/65 passed |
-| Native-core functional GLS checks | 457/457 passed |
 
-Results are derived from archived simulation and
-implementation reports across the corresponding validated
-development milestones.
+| Scoreboard-checked bytes | 3,607,812 |
 
-## Hardware Architecture
+| Assertion failures in V6 regression | 0 |
 
-![Architecture](docs/architecture.svg)
+| RTL mutation faults identified | 9/9 |
 
-The subsystem integrates four master-facing AXI interfaces
-with a shared eight-bank memory architecture.
+| X-state verification | 65/65 passed |
 
-### Architectural Features
+| Native-core functional GLS | 457/457 passed |
 
-- Four independent master-facing interfaces
-- Eight parallel memory banks
-- Per-bank round-robin arbitration
-- Pipelined memory request and response handling
-- Independent read and write address FIFOs
-- AXI4 INCR burst support
-- Transaction ID handling
-- Multiple outstanding transactions
-- Byte-level write strobes
-- Ready/valid flow control
-- Address validation and error responses
-- Reset recovery and backpressure handling
 
-### Architecture Specifications
 
-| Parameter | Configuration |
-|---|---|
-| Master ports | 4 |
-| Memory banks | 8 |
-| Bank depth | 1,024 words |
-| Data width | 32 bits |
-| Address width | 32 bits |
-| AXI ID width | 4 bits |
-| Total memory capacity | 32 KiB |
-| Supported burst type | INCR |
-| Supported burst length | 1–16 beats |
-| Arbitration | Round robin |
-| AW/AR FIFO depth | 4 entries each |
+!\[Verification Dashboard](docs/images/1\_Dashboard1.png)
 
-The AXI implementation supports a defined protocol subset
-and is not presented as a certified full AXI4 implementation.
 
-## RTL Design
 
-The RTL is organized into modular components responsible
-for memory access, address decoding, transaction buffering,
-arbitration and response generation.
+\## Hardware Architecture
 
-| Module | Responsibility |
-|---|---|
-| `banked_memory.sv` | Multi-master banked memory controller |
-| `memory_bank.sv` | Individual memory bank |
-| `mem_if.sv` | Native memory interface |
-| `axi_if.sv` | AXI interface definitions |
-| `axi_fifo.sv` | Transaction buffering |
-| `axi_slave.sv` | AXI slave implementation |
-| `axi_slave_v4.sv` | Extended outstanding transaction support |
-| `axi_memory_top.sv` | AXI memory subsystem integration |
 
-## UVM Verification Environment
-
-The verification environment follows a reusable,
-transaction-level UVM architecture.
 
 ```mermaid
+
 flowchart TD
-    A[UVM Test] --> B[Virtual Sequence]
-    B --> C[Virtual Sequencer]
-    C --> D[AXI Agents x4]
-    D --> E[Sequencers]
-    E --> F[Drivers]
-    F --> G[AXI Virtual Interfaces]
-    G --> H[DUT]
-    G --> I[Monitors]
-    I --> J[Reference Scoreboard]
-    I --> K[Functional Coverage]
-    H --> L[Protocol Assertions]
-    J --> M[Verification Results]
-    K --> M
-    L --> M
+
+&#x20;   A\[Four AXI master-facing ports] --> B\[Independent AW and AR FIFOs]
+
+&#x20;   B --> C\[AXI burst engines]
+
+&#x20;   C --> D\[Address decoding and request pipeline]
+
+&#x20;   D --> E\[Per-bank round-robin arbitration]
+
+&#x20;   E --> F\[Eight independent BRAM banks]
+
+&#x20;   F --> G\[Pipelined response handling]
+
+&#x20;   G --> A
+
 ```
 
-### Verification Components
 
-- Randomizable AXI transaction objects
-- Configurable UVM agents
-- Drivers and monitors
-- Transaction sequencers
-- Virtual sequences and virtual sequencers
-- Independent byte-level reference memory
-- Self-checking scoreboard
-- Functional coverage collectors
-- SystemVerilog protocol assertions
-- Automated regression execution and analysis
 
-## Verification Methodology
+\### Design Features
 
-| Test | Verification Objective |
-|---|---|
-| Smoke | Basic read/write functionality |
-| Random | Constrained-random memory traffic |
-| Stress | Concurrent traffic and contention |
-| Error | Invalid requests and error responses |
-| Full | Combined verification scenarios |
 
-The standard regression executed five test categories
-using five deterministic random seeds:
 
-`42`, `101`, `202`, `303`, `404`
+\- Four independent AXI master-facing interfaces
 
-### Regression Results
+\- Eight 1024 x 32-bit memory banks
 
-| Metric | Result |
-|---|---:|
-| Total simulation runs | 25 |
-| Passed | 25 |
-| Failed | 0 |
-| Pass rate | 100% |
-| Verified transactions | 278,960 |
-| Checked bytes | 3,607,812 |
-| Assertion failures | 0 |
+\- Independent read and write address FIFOs
 
-[Regression summary](reports/v6/standard_20261202_031140_741384/regression_summary.json)
-|
-[Detailed CSV results](reports/v6/standard_20261202_031140_741384/regression_results.csv)
-|
-[Verification dashboard](reports/v6/standard_20261202_031140_741384/verification_dashboard.html)
+\- AXI4 INCR bursts of 1–16 beats
 
-![UVM Simulation](docs/images/10_uvm_simulation_results.png.png)
+\- Byte-strobe writes and transaction ID handling
 
-## Functional Coverage
+\- Round-robin arbitration and pipelined responses
 
-Functional coverage is used to evaluate the exercised
-transaction scenarios and memory access behavior.
+\- Backpressure, address validation and reset recovery
 
-The full test achieved 100% functional coverage under
-the implemented coverage model.
 
-| Coverage Metric | Result |
-|---|---:|
-| Maximum per-run functional coverage | 100% |
-| Mean per-run functional coverage | 87.68% |
-| Minimum per-run functional coverage | 69.71% |
 
-Functional coverage is distinct from simulator-instrumented
-RTL statement, branch, toggle and FSM coverage.
+\*\*RTL entry point:\*\* \[`axi\_memory\_top.sv`](rtl/axi/axi\_memory\_top.sv)
 
-### Regression Dashboard
 
-![Dashboard](docs/images/1_Dashboard1.png)
 
-![Coverage Dashboard](docs/images/1_Dashboard2.png)
+!\[RTL Schematic](docs/images/09\_rtl\_schematic.png.png)
 
-![Verification Analysis](docs/images/1_Dashboard3.png)
 
-![Regression Analysis](docs/images/1_Dashboard4.png)
 
-## RTL Mutation Testing
+\## Design Verification
 
-Mutation testing evaluates whether the verification
-environment can identify intentionally injected RTL faults.
 
-| Mutation | Injected Fault | Final Classification |
-|---|---|---|
-| M1 | Byte strobe corruption | Detected |
-| M2 | Read data corruption | Detected |
-| M3 | Memory bank aliasing | Detected |
-| M4 | Incorrect BID | Detected |
-| M5 | Incorrect RLAST | Detected |
-| M6 | Incorrect error response | Detected |
-| M7 | Read response instability | Detected |
-| M8 | Dropped AR request | Detected |
-| M9 | Port starvation | Detected |
 
-**Final reported mutation score: 9/9 (100%).**
+The SystemVerilog/UVM environment includes:
 
-The original automated classification detected seven
-mutants and marked two as inconclusive. Subsequent offline
-analysis of the existing simulation logs identified
-verification failure evidence for the remaining two.
 
-No additional simulations were performed during the
-reclassification.
 
-Both original and reclassified reports are retained.
+\- Four configurable agents with drivers, monitors and sequencers
 
-[Original mutation results](reports/v7/quick_20261202_035707_391502/mutation_summary.json)
+\- Constrained-random transactions and virtual sequences
 
-[Final mutation results](reports/v7/quick_20261202_035707_391502/reclassified_20261202_041300_471997/mutation_summary.json)
+\- Independent byte-level reference memory and scoreboard
 
-[Reclassification provenance](reports/v7/quick_20261202_035707_391502/reclassified_20261202_041300_471997/provenance.json)
+\- Functional coverage, cross coverage and protocol assertions
 
-## FPGA Implementation
+\- Python-based multi-seed regression and mutation analysis
 
-The optimized native memory core achieved post-route
-timing closure at approximately 180 MHz on Artix-7.
 
-### Resource Utilization
+
+```mermaid
+
+flowchart TD
+
+&#x20;   A\[UVM Test] --> B\[Virtual Sequencer]
+
+&#x20;   B --> C\[Four AXI Agents]
+
+&#x20;   C --> D\[Drivers]
+
+&#x20;   D --> E\[DUT]
+
+&#x20;   E --> F\[Monitors]
+
+&#x20;   F --> G\[Reference Scoreboard]
+
+&#x20;   F --> H\[Coverage Collector]
+
+&#x20;   E --> I\[Protocol Assertions]
+
+```
+
+
+
+\*\*Verification entry point:\*\* \[`tb\_axi\_uvm.sv`](verification/axi/uvm/tb\_axi\_uvm.sv)
+
+
+
+\### Regression Results
+
+
+
+Five test categories — smoke, random, stress, error and full — were executed across five deterministic seeds.
+
+
+
+\[Regression summary](reports/v6/standard\_20261202\_031140\_741384/regression\_summary.json) |
+
+\[Detailed CSV](reports/v6/standard\_20261202\_031140\_741384/regression\_results.csv) |
+
+\[Dashboard](reports/v6/standard\_20261202\_031140\_741384/verification\_dashboard.html)
+
+
+
+\### Mutation Testing
+
+
+
+Nine RTL faults were evaluated, covering:
+
+
+
+\- Byte-strobe and read-data corruption
+
+\- Memory bank aliasing
+
+\- Incorrect transaction IDs and burst termination
+
+\- Incorrect error responses
+
+\- Response instability under backpressure
+
+\- Dropped requests and port starvation
+
+
+
+The initial classifier identified seven faults; offline analysis of existing logs resolved two inconclusive classifications to obtain 9/9 detected. No additional simulations were performed during reclassification.
+
+
+
+\[Mutation Results](reports/v7/quick\_20261202\_035707\_391502/reclassified\_20261202\_041300\_471997/mutation\_summary.json) |
+
+\[Provenance](reports/v7/quick\_20261202\_035707\_391502/reclassified\_20261202\_041300\_471997/provenance.json)
+
+
+
+\## FPGA Implementation
+
+
+
+Target: AMD Xilinx Artix-7 XC7A100T
+
+
 
 | Resource | Utilization |
+
 |---|---:|
+
 | Slice LUTs | 1,165 |
+
 | Slice Registers | 410 |
-| Block RAM | 8 |
+
+| BRAM | 8 |
+
 | DSP | 0 |
-| Clock frequency | 180 MHz |
-| WNS | +0.039 ns |
 
-These implementation results apply to the validated
-native memory core, rather than the complete AXI/UVM
-subsystem.
 
-![FPGA](docs/images/02_FPGA.png.png)
 
-![Synthesized Netlist](docs/images/03_synthesized_netlist.png.png)
+The native memory core achieved approximately 180 MHz post-route timing closure.
 
-### Timing Analysis
 
-![Timing Summary](docs/images/04_timing_summary.png.png)
 
-### Resource Utilization
+\[Timing Report](reports/timing\_v2\_180MHz.rpt) |
 
-![Resource Utilization](docs/images/05_resource_utilization.png.png)
+\[Utilization Report](reports/utilization\_v2\_routed.rpt)
 
-## AXI Transaction Verification
 
-### AXI Write Transaction
 
-![AXI Write](docs/images/06_axi_write_waveform.png.png)
+\## Verification Evidence
 
-### AXI Read Transaction
 
-![AXI Read](docs/images/07_axi_read_waveform.png.png)
 
-### Multiple Outstanding Transactions
+| Evidence | Report |
 
-![Outstanding Transactions](docs/images/08_outstanding_transactions.png.png)
-
-### RTL Schematic
-
-![RTL Schematic](docs/images/09_rtl_schematic.png.png)
-
-## Advanced Verification
-
-### X-State Verification
-
-Dedicated simulation checks were performed to evaluate
-unknown-state handling and signal integrity.
-
-**Recorded result: 65/65 checks passed.**
-
-![X-State Verification](docs/images/12_xstate_verification.png.png)
-
-### Gate-Level Simulation
-
-Post-synthesis functional gate-level simulation was
-performed on the native memory core.
-
-**Recorded result: 457/457 checks passed.**
-
-![Gate-Level Simulation](docs/images/13_gate_level_simulation.png.png)
-
-## Project Evolution
-
-| Version | Development Milestone |
 |---|---|
-| V1 | Baseline multi-bank memory RTL |
-| V2 | Pipelining and timing optimization |
-| V3 | AXI4 integration |
-| V4 | FIFO and outstanding transaction support |
-| V5 | Reusable UVM verification environment |
-| V6 | Automated multi-seed regression |
-| V7 | RTL mutation testing |
-| V8 | RTL code coverage investigation |
-| V9 | X-state and functional gate-level verification |
 
-Validated historical source snapshots are retained for
-traceability and comparison.
+| Outstanding transactions | \[Mixed traffic test](reports/v4/axi\_mixed\_pass.log) |
 
-## Repository Structure
+| UVM full test | \[Simulation log](reports/v5/uvm\_full\_pass.log) |
+
+| X-state verification | \[65 passing checks](reports/v9/xstate\_pass.log) |
+
+| Functional gate-level simulation | \[457 passing checks](reports/v9/gls\_simulation.log) |
+
+| Waveforms and screenshots | \[Evidence gallery](docs/images/) |
+
+
+
+\## Repository Structure
+
+
 
 ```text
+
 WarpMem-VX/
-├── rtl/
-│   ├── axi/
-│   ├── banked_memory.sv
-│   ├── memory_bank.sv
-│   └── mem_if.sv
-├── verification/
-│   └── axi/uvm/
-│       ├── agents/
-│       ├── env/
-│       ├── sequences/
-│       └── tests/
-├── tb/
-│   ├── axi/
-│   └── v9/
-├── scripts/
-│   ├── v6/
-│   └── v7/
-├── constraints/
-├── docs/
-│   └── images/
-├── reports/
-├── baseline/
-├── validated_fifo/
-├── validated_transaction/
-├── validated_v2/
-├── validated_v3/
-├── validated_v4/
-├── validated_v5/
-├── validated_v6/
-├── validated_v7/
-├── validated_v7_final/
-├── validated_v8/
-├── validated_v9/
-├── create_project.tcl
-├── .gitignore
+
+├── rtl/              # Synthesizable SystemVerilog RTL
+
+├── verification/     # UVM environment and assertions
+
+├── tb/               # Native, AXI, X-state and GLS tests
+
+├── scripts/          # Regression and mutation automation
+
+├── constraints/      # FPGA timing constraints
+
+├── docs/             # Technical documentation and visuals
+
+├── reports/          # Recorded verification evidence
+
+├── create\_project.tcl
+
 └── README.md
+
 ```
 
-## Tools and Technologies
 
-| Category | Technology |
-|---|---|
-| Hardware description | Verilog, SystemVerilog |
-| Verification methodology | UVM, SVA |
-| Communication protocol | AXI4 subset |
-| FPGA design | AMD Xilinx Vivado |
-| Simulation | XSim |
-| Automation | Python, Tcl |
-| Analysis | CSV, JSON, HTML dashboards |
-| Version control | Git, GitHub |
 
-## Getting Started
+Historical RTL revisions are preserved in the
 
-### Clone the Repository
+\[V9 original archive](https://github.com/Snipy19/WarpMem-VX/tree/v9-original).
+
+
+
+\## Reproduction
+
+
 
 ```bash
+
 git clone https://github.com/Snipy19/WarpMem-VX.git
+
 cd WarpMem-VX
+
 ```
 
-### Prerequisites
 
-- AMD Xilinx Vivado with XSim
-- SystemVerilog and UVM simulation support
-- Python 3
-- Appropriate FPGA device support
 
-### Native Memory Simulation
+Tools: Vivado 2025.1, XSim, SystemVerilog, UVM, Python and Tcl.
 
-Open Vivado and use the Tcl console:
 
-```tcl
-source create_project.tcl
-```
 
-The included Tcl script provides the legacy native-memory
-project setup. Review the device selection, clock constraint
-and source configuration before reproducing a specific
-validated implementation.
+The existing project-generation script supports the legacy native-memory setup. Advanced regression scripts require a configured Vivado installation and compiled simulation snapshots.
 
-### Regression and Mutation Testing
 
-The automation scripts are available under:
 
-```text
-scripts/v6/regression.py
-scripts/v6/dashboard.py
-scripts/v7/mutation_runner.py
-scripts/v7/mutation_runner_v73.py
-```
+\## Validation Scope
 
-The archived scripts may require local Vivado installation
-paths and compiled simulation snapshots to be configured.
 
-Generated simulator builds are intentionally excluded
-from version control.
 
-The archived reports provide evidence of the original
-validated runs. A fully portable, clean-clone simulation
-workflow remains a future improvement.
+\- The implemented AXI4 interface supports a defined protocol subset.
 
-## Known Limitations
+\- The 100% result refers to peak functional coverage under the implemented coverage model, not RTL code coverage.
 
-- The AXI4 implementation supports a defined protocol subset.
-- Functional coverage does not imply complete RTL code coverage.
-- V8 simulator-instrumented code coverage was attempted but
-  encountered an XSim generated-C compilation limitation.
-- Formal property verification is not yet completed.
-- Native memory-core timing and GLS results are reported
-  separately from AXI/UVM regression results.
-- Historical regression results correspond to their
-  respective validated RTL revisions.
-- The original verification plan and project-generation
-  scripts require updates for the complete V9 workflow.
+\- Timing and GLS results apply to the native memory core.
 
-## Future Development
+\- Historical results correspond to their respective archived RTL revisions.
 
-- Requirements traceability and verification sign-off
-- RTL code coverage and coverage closure
-- Formal verification of arbitration and FIFO properties
-- Portable simulation and regression workflows
-- Additional protocol verification and debugging
-- Continuous integration for automated RTL validation
+\- Full formal verification, RTL code coverage closure and clean-clone build automation remain future work.
 
-## Author
 
-**Dhruv Raj Ghai**
+
+\## Author
+
+
+
+\*\*Dhruv Raj Ghai\*\*
+
+
 
 Electronics and Communication Engineering  
+
 Thapar Institute of Engineering and Technology
 
-[GitHub](https://github.com/Snipy19) |
-[LinkedIn](https://www.linkedin.com/in/dhruv-raj-ghai-0403591bb/)
 
----
 
-WarpMem-VX is an independent hardware architecture
-and design verification project focused on parallel
-memory subsystems and pre-silicon verification.
-    
+\[LinkedIn](https://www.linkedin.com/in/dhruv-raj-ghai-0403591bb/) | \[GitHub](https://github.com/Snipy19)
+
+
+

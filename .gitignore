@@ -100,3 +100,7 @@ secrets.json
 !docs/**/*.svg
 !docs/**/*.dot
 !docs/**/*.md
+
+# Archived development snapshots
+/baseline/
+/validated_*/
