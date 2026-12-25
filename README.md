@@ -1,360 +1,112 @@
+﻿# WarpMem-VX
 
+**Four-port banked memory controller | SystemVerilog RTL, AXI4 and UVM**
 
-\# WarpMem-VX
+WarpMem-VX is a GPU-inspired, 32 KiB on-chip memory subsystem that lets four independent requesters share eight BRAM banks. Separate read and write address queues absorb bursts at each AXI port. Word interleaving lets requests to different banks progress in parallel, while per-bank round-robin arbitration resolves conflicts between requesters targeting the same bank.
 
+## Results at a glance
 
+| Engineering result | Recorded evidence |
+| --- | --- |
+| **36 simultaneous outstanding AXI transactions** | V4 mixed read/write test observed 9 per port across 4 ports. All four passed reset recovery. [Test log][mixed-log] |
+| **25/25 UVM runs passed** | V6 ran 5 tests across 5 seeds and reported 278,960 transactions, 3,607,812 scoreboard-checked bytes and 0 assertion failures. [Summary][v6-summary] · [Per-run CSV][v6-csv] |
+| **100% peak functional coverage** | Every V6 full-test seed reached 100% on the implemented functional coverage model. Mean per-run coverage across the matrix was 87.68%. [Per-run CSV][v6-csv] |
+| **9/9 injected RTL faults detected** | V7 quick campaign, including two detections resolved by offline log reclassification. [Mutation results][mutation-summary] · [Provenance][mutation-provenance] |
+| **180 MHz target met for the native core** | Post-route Vivado timing at a 5.556 ns period on Artix-7, with +0.039 ns setup WNS. [Timing report][timing] |
+| **65/65 X-state checks and 457/457 functional gate-level checks passed** | V9 native-core RTL X-state test and functional netlist simulation. [X-state log][xstate] · [GLS log][gls] |
 
-\*\*GPU-Inspired AXI4 Memory Controller | RTL Design \& UVM Verification\*\*
-
-
-
-!\[SystemVerilog](https://img.shields.io/badge/HDL-SystemVerilog-blue)
-
-!\[UVM](https://img.shields.io/badge/Verification-UVM-green)
-
-!\[AXI4](https://img.shields.io/badge/Protocol-AXI4-orange)
-
-!\[Regression](https://img.shields.io/badge/Regression-25%2F25\_Passed-brightgreen)
-
-
-
-WarpMem-VX is a GPU-inspired, multi-master banked memory subsystem combining synthesizable SystemVerilog RTL with a reusable UVM verification environment.
-
-
-
-The project explores parallel memory access, arbitration, AXI burst transactions, outstanding requests and coverage-driven pre-silicon verification.
-
-
-
-\## Key Engineering Results
-
-
-
-| Metric | Recorded Result |
-
-|---|---:|
-
-| Memory architecture | 4 masters, 8 banks, 32 KiB |
-
-| Outstanding transactions | 36 across four ports |
-
-| Native memory-core timing closure | 180 MHz |
-
-| Post-route WNS | +0.039 ns |
-
-| Verified transactions | 278,960 |
-
-| Multi-seed regression | 25/25 passed |
-
-| Peak functional coverage | 100% |
-
-| Scoreboard-checked bytes | 3,607,812 |
-
-| Assertion failures in V6 regression | 0 |
-
-| RTL mutation faults identified | 9/9 |
-
-| X-state verification | 65/65 passed |
-
-| Native-core functional GLS | 457/457 passed |
-
-
-
-!\[Verification Dashboard](docs/images/1\_Dashboard1.png)
-
-
-
-\## Hardware Architecture
-
-
+## RTL architecture
 
 ```mermaid
-
-flowchart TD
-
-&#x20;   A\[Four AXI master-facing ports] --> B\[Independent AW and AR FIFOs]
-
-&#x20;   B --> C\[AXI burst engines]
-
-&#x20;   C --> D\[Address decoding and request pipeline]
-
-&#x20;   D --> E\[Per-bank round-robin arbitration]
-
-&#x20;   E --> F\[Eight independent BRAM banks]
-
-&#x20;   F --> G\[Pipelined response handling]
-
-&#x20;   G --> A
-
+flowchart LR
+    A["4 AXI requester ports"] --> Q["4-entry AW and AR queues per port"]
+    Q --> E["Per-port burst engine"]
+    E --> D["Native request registers and address decode"]
+    D --> R["Per-bank round-robin arbiters"]
+    R --> M["8 BRAM banks, 1024 × 32 bits each"]
+    M --> P["Native response pipeline"]
+    P --> E
+    E --> B["AXI B and R response channels"]
 ```
 
+| Design choice | Implementation |
+| --- | --- |
+| **Queueing** | Each AXI port has independent four-entry AW and AR FIFOs in [`axi_slave_v4.sv`](rtl/axi/axi_slave_v4.sv). The port's burst engine turns accepted commands into native memory beats and returns AXI IDs and responses. |
+| **Bank mapping** | Byte address bits `[4:2]` select the bank and `[14:5]` select the row. Sequential 32-bit words rotate through the eight banks. See [`banked_memory.sv`](rtl/banked_memory.sv). |
+| **Arbitration and timing** | Each bank independently selects one requester by round robin. The native core registers incoming requests and pipelines BRAM responses, holding them until the requester accepts them. |
+| **AXI4 subset** | Four ports with 32-bit data, 4-bit IDs and byte write strobes. Supported transfers are word-aligned `INCR` bursts of 1–16 beats. The burst engine returns `SLVERR` for unsupported burst attributes or a 4 KiB boundary crossing, and `DECERR` for otherwise valid bursts outside the 32 KiB address space. See [`axi_slave.sv`](rtl/axi/axi_slave.sv). |
 
+Start with [`axi_memory_top.sv`](rtl/axi/axi_memory_top.sv) for the AXI subsystem and [`banked_memory.sv`](rtl/banked_memory.sv) for the native core.
 
-\### Design Features
+## Design verification
 
+Four UVM agents drive and monitor the AXI ports. Virtual sequences coordinate constrained-random and directed traffic. An independent byte-addressed reference model checks data integrity, including partial writes. Drivers, monitors and SystemVerilog assertions check protocol behavior, including response IDs, burst termination and signal stability under backpressure. Functional coverage tracks traffic across ports, operations, banks, burst lengths, strobes and response types.
 
+- **Regression.** Smoke, random, stress, error and full tests ran with seeds `42`, `101`, `202`, `303` and `404`. [Dashboard][v6-dashboard] · [Raw logs][v6-logs]
+- **Contention and recovery.** The directed mixed-traffic test exercised simultaneous read/write acceptance, address-channel stalls and reset recovery. [Testbench](tb/axi/tb_axi_mixed.sv) · [Run log][mixed-log]
+- **Checker validation.** Fault injection exercised data corruption, bank aliasing, write IDs, read burst termination, response codes, stalled response stability and forward progress. The automated classifier reported seven detections and two inconclusive results. Existing logs supplied evidence for both remaining faults, bringing the result to 9/9 without additional simulation. [Mutation results][mutation-summary] · [Provenance][mutation-provenance]
 
-\- Four independent AXI master-facing interfaces
+![WarpMem-VX UVM regression dashboard](docs/images/1_Dashboard1.png)
 
-\- Eight 1024 x 32-bit memory banks
+Read the [UVM top](verification/axi/uvm/tb_axi_uvm.sv), [scoreboard](verification/axi/uvm/env/axi_scoreboard.svh), [coverage model](verification/axi/uvm/env/axi_coverage.svh) and [protocol assertions](verification/axi/uvm/axi_assertions.sv).
 
-\- Independent read and write address FIFOs
+## FPGA implementation
 
-\- AXI4 INCR bursts of 1–16 beats
+The archived Vivado 2025.1 implementation targets **AMD Artix-7 XC7A100T-CSG324-1**. The routed `banked_memory` design met the 5.556 ns clock constraint with **+0.039 ns setup WNS**, **0.000 ns setup TNS** and **+0.194 ns worst hold slack**. The routed utilization report records **1,165 LUTs**, **410 registers**, **8 RAMB36E1 blocks** and **0 DSPs**. These figures apply to the native memory core. [Timing report][timing] · [Utilization report][utilization]
 
-\- Byte-strobe writes and transaction ID handling
+## Run the AXI UVM smoke test
 
-\- Round-robin arbitration and pipelined responses
+Use PowerShell from the repository root with Vivado 2025.1 installed on Windows. Set `$vivadoBin` to your Vivado `bin` directory. The commands compile and run seed 42 in an ignored build directory.
 
-\- Backpressure, address validation and reset recovery
+```powershell
+$vivadoBin = 'C:\Xilinx\2025.1\Vivado\bin'
+$build = New-Item -ItemType Directory -Force vivado_build/readme-smoke
+Push-Location $build.FullName
+try {
+    $src = '../..'
+    $uvm = "$src/verification/axi/uvm"
+    & "$vivadoBin/xvlog.bat" -sv -L uvm -i $uvm `
+        "$src/rtl/memory_bank.sv" "$src/rtl/banked_memory.sv" `
+        "$src/rtl/axi/axi_if.sv" "$src/rtl/axi/axi_fifo.sv" `
+        "$src/rtl/axi/axi_slave.sv" "$src/rtl/axi/axi_slave_v4.sv" `
+        "$src/rtl/axi/axi_memory_top.sv" `
+        "$uvm/axi_uvm_pkg.sv" "$uvm/axi_assertions.sv" "$uvm/tb_axi_uvm.sv"
+    if ($LASTEXITCODE -ne 0) { throw 'xvlog failed' }
 
+    & "$vivadoBin/xelab.bat" --relax --timescale 1ns/1ps --mt 2 -L uvm `
+        -s tb_axi_uvm_behav tb_axi_uvm
+    if ($LASTEXITCODE -ne 0) { throw 'xelab failed' }
 
-
-\*\*RTL entry point:\*\* \[`axi\_memory\_top.sv`](rtl/axi/axi\_memory\_top.sv)
-
-
-
-!\[RTL Schematic](docs/images/09\_rtl\_schematic.png.png)
-
-
-
-\## Design Verification
-
-
-
-The SystemVerilog/UVM environment includes:
-
-
-
-\- Four configurable agents with drivers, monitors and sequencers
-
-\- Constrained-random transactions and virtual sequences
-
-\- Independent byte-level reference memory and scoreboard
-
-\- Functional coverage, cross coverage and protocol assertions
-
-\- Python-based multi-seed regression and mutation analysis
-
-
-
-```mermaid
-
-flowchart TD
-
-&#x20;   A\[UVM Test] --> B\[Virtual Sequencer]
-
-&#x20;   B --> C\[Four AXI Agents]
-
-&#x20;   C --> D\[Drivers]
-
-&#x20;   D --> E\[DUT]
-
-&#x20;   E --> F\[Monitors]
-
-&#x20;   F --> G\[Reference Scoreboard]
-
-&#x20;   F --> H\[Coverage Collector]
-
-&#x20;   E --> I\[Protocol Assertions]
-
+    $run = '""{0}\xsim.bat" tb_axi_uvm_behav --runall --sv_seed 42 --testplusarg "UVM_TESTNAME=axi_smoke_test""' -f $vivadoBin
+    cmd.exe /d /c $run
+    if ($LASTEXITCODE -ne 0) { throw 'xsim failed' }
+} finally {
+    Pop-Location
+}
 ```
 
+The smoke test reports `SCOREBOARD_PASS`, `TOTAL_TRANSACTIONS=2352`, zero assertion failures and zero UVM errors or fatals.
 
+The archived [V6 regression runner](scripts/v6/regression.py) uses Python 3 and defaults to a Vivado project-generated `tb_axi_uvm_behav` snapshot. To use the standalone build above, point the runner's `SIM_DIR` to `ROOT / "vivado_build" / "readme-smoke"` and match its `XSIM` path to your installation. Run `python scripts/v6/regression.py --mode standard` from the repository root for the 25-run matrix. The [legacy Tcl project](create_project.tcl) configures the native-memory testbench and targets Kintex-7.
 
-\*\*Verification entry point:\*\* \[`tb\_axi\_uvm.sv`](verification/axi/uvm/tb\_axi\_uvm.sv)
+## Validation scope
 
+The AXI results cover the implemented subset, and coverage numbers come from the UVM functional coverage model. The timing and functional GLS reports apply to `banked_memory`. Full AXI4 compliance, formal verification and RTL code coverage closure remain open. The [V9 archive tag](https://github.com/Snipy19/WarpMem-VX/tree/v9-original) preserves the historical revisions behind the reports.
 
+## Author
 
-\### Regression Results
+**Dhruv Raj Ghai** · Electronics and Communication Engineering, Thapar Institute of Engineering and Technology
 
+[LinkedIn](https://www.linkedin.com/in/dhruv-raj-ghai-0403591bb/) · [GitHub](https://github.com/Snipy19)
 
-
-Five test categories — smoke, random, stress, error and full — were executed across five deterministic seeds.
-
-
-
-\[Regression summary](reports/v6/standard\_20261202\_031140\_741384/regression\_summary.json) |
-
-\[Detailed CSV](reports/v6/standard\_20261202\_031140\_741384/regression\_results.csv) |
-
-\[Dashboard](reports/v6/standard\_20261202\_031140\_741384/verification\_dashboard.html)
-
-
-
-\### Mutation Testing
-
-
-
-Nine RTL faults were evaluated, covering:
-
-
-
-\- Byte-strobe and read-data corruption
-
-\- Memory bank aliasing
-
-\- Incorrect transaction IDs and burst termination
-
-\- Incorrect error responses
-
-\- Response instability under backpressure
-
-\- Dropped requests and port starvation
-
-
-
-The initial classifier identified seven faults; offline analysis of existing logs resolved two inconclusive classifications to obtain 9/9 detected. No additional simulations were performed during reclassification.
-
-
-
-\[Mutation Results](reports/v7/quick\_20261202\_035707\_391502/reclassified\_20261202\_041300\_471997/mutation\_summary.json) |
-
-\[Provenance](reports/v7/quick\_20261202\_035707\_391502/reclassified\_20261202\_041300\_471997/provenance.json)
-
-
-
-\## FPGA Implementation
-
-
-
-Target: AMD Xilinx Artix-7 XC7A100T
-
-
-
-| Resource | Utilization |
-
-|---|---:|
-
-| Slice LUTs | 1,165 |
-
-| Slice Registers | 410 |
-
-| BRAM | 8 |
-
-| DSP | 0 |
-
-
-
-The native memory core achieved approximately 180 MHz post-route timing closure.
-
-
-
-\[Timing Report](reports/timing\_v2\_180MHz.rpt) |
-
-\[Utilization Report](reports/utilization\_v2\_routed.rpt)
-
-
-
-\## Verification Evidence
-
-
-
-| Evidence | Report |
-
-|---|---|
-
-| Outstanding transactions | \[Mixed traffic test](reports/v4/axi\_mixed\_pass.log) |
-
-| UVM full test | \[Simulation log](reports/v5/uvm\_full\_pass.log) |
-
-| X-state verification | \[65 passing checks](reports/v9/xstate\_pass.log) |
-
-| Functional gate-level simulation | \[457 passing checks](reports/v9/gls\_simulation.log) |
-
-| Waveforms and screenshots | \[Evidence gallery](docs/images/) |
-
-
-
-\## Repository Structure
-
-
-
-```text
-
-WarpMem-VX/
-
-├── rtl/              # Synthesizable SystemVerilog RTL
-
-├── verification/     # UVM environment and assertions
-
-├── tb/               # Native, AXI, X-state and GLS tests
-
-├── scripts/          # Regression and mutation automation
-
-├── constraints/      # FPGA timing constraints
-
-├── docs/             # Technical documentation and visuals
-
-├── reports/          # Recorded verification evidence
-
-├── create\_project.tcl
-
-└── README.md
-
-```
-
-
-
-Historical RTL revisions are preserved in the
-
-\[V9 original archive](https://github.com/Snipy19/WarpMem-VX/tree/v9-original).
-
-
-
-\## Reproduction
-
-
-
-```bash
-
-git clone https://github.com/Snipy19/WarpMem-VX.git
-
-cd WarpMem-VX
-
-```
-
-
-
-Tools: Vivado 2025.1, XSim, SystemVerilog, UVM, Python and Tcl.
-
-
-
-The existing project-generation script supports the legacy native-memory setup. Advanced regression scripts require a configured Vivado installation and compiled simulation snapshots.
-
-
-
-\## Validation Scope
-
-
-
-\- The implemented AXI4 interface supports a defined protocol subset.
-
-\- The 100% result refers to peak functional coverage under the implemented coverage model, not RTL code coverage.
-
-\- Timing and GLS results apply to the native memory core.
-
-\- Historical results correspond to their respective archived RTL revisions.
-
-\- Full formal verification, RTL code coverage closure and clean-clone build automation remain future work.
-
-
-
-\## Author
-
-
-
-\*\*Dhruv Raj Ghai\*\*
-
-
-
-Electronics and Communication Engineering  
-
-Thapar Institute of Engineering and Technology
-
-
-
-\[LinkedIn](https://www.linkedin.com/in/dhruv-raj-ghai-0403591bb/) | \[GitHub](https://github.com/Snipy19)
-
-
-
+[mixed-log]: reports/v4/axi_mixed_pass.log
+[v6-summary]: reports/v6/standard_20261202_031140_741384/regression_summary.json
+[v6-csv]: reports/v6/standard_20261202_031140_741384/regression_results.csv
+[v6-dashboard]: reports/v6/standard_20261202_031140_741384/verification_dashboard.html
+[v6-logs]: reports/v6/standard_20261202_031140_741384/logs/
+[mutation-summary]: reports/v7/quick_20261202_035707_391502/reclassified_20261202_041300_471997/mutation_summary.json
+[mutation-provenance]: reports/v7/quick_20261202_035707_391502/reclassified_20261202_041300_471997/provenance.json
+[timing]: reports/timing_v2_180MHz.rpt
+[utilization]: reports/utilization_v2_routed.rpt
+[xstate]: reports/v9/xstate_pass.log
+[gls]: reports/v9/gls_simulation.log
